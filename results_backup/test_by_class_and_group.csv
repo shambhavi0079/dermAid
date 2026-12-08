@@ -1,0 +1,13 @@
+class,group,mean,size
+folliculitis,I-II,0.75,4
+folliculitis,III,0.8,5
+folliculitis,IV-VI,0.5,6
+pityriasis_rosea,I-II,0.667,3
+pityriasis_rosea,III,1.0,3
+pityriasis_rosea,IV-VI,0.875,8
+psoriasis,I-II,0.333,3
+psoriasis,III,1.0,1
+psoriasis,IV-VI,0.909,11
+scabies,I-II,1.0,5
+scabies,III,1.0,5
+scabies,IV-VI,0.778,9
