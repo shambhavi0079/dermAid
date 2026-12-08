@@ -1,0 +1,13 @@
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\backend
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\filelist.txt
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\frontend
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\skin_model
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\symptom_checker
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\backend\main.py
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\backend\README.md
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\skin_model\data
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\skin_model\explore_data.py
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\skin_model\train.py
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\skin_model\data\fitzpatrick17k.csv
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\symptom_checker\data
+C:\Users\Shambhavi\OneDrive\Desktop\DermAid\symptom_checker\train_rf.py
