@@ -1,0 +1,10 @@
+,contact_dermatitis,folliculitis,melanoma_bcc,pityriasis_rosea,psoriasis,scabies,seborrheic_dermatitis,urticaria,vitiligo
+contact_dermatitis,4,0,2,0,0,0,0,0,0
+folliculitis,0,13,1,1,0,0,0,0,0
+melanoma_bcc,1,1,45,0,0,1,1,0,0
+pityriasis_rosea,1,1,0,11,0,1,0,0,0
+psoriasis,1,0,0,0,14,0,0,0,0
+scabies,0,2,1,1,1,14,0,0,0
+seborrheic_dermatitis,0,0,0,0,1,2,5,0,0
+urticaria,1,1,0,0,0,0,0,4,0
+vitiligo,0,0,0,0,1,0,0,0,5
