@@ -1,0 +1,16 @@
+candidate class,matched labels,total,types I-II,type III,types IV-VI,unlabelled
+Acne vulgaris,acne; acne vulgaris,518,332,83,101,2
+Eczema,eczema,204,116,38,47,3
+Tinea / fungal,,0,0,0,0,0
+Scabies,scabies,339,103,73,135,28
+Urticaria,urticaria; urticaria pigmentosa,263,138,58,65,2
+Psoriasis,psoriasis,653,345,101,176,31
+Vitiligo,vitiligo,166,23,34,102,7
+Impetigo,,0,0,0,0,0
+Folliculitis,folliculitis,342,127,99,91,25
+Contact dermatitis,allergic contact dermatitis,430,259,75,86,10
+Seborrheic dermatitis,seborrheic dermatitis,126,73,23,30,0
+Pityriasis rosea,pityriasis rosea,193,55,40,97,1
+Molluscum contagiosum,,0,0,0,0,0
+Warts (verruca),,0,0,0,0,0
+Suspicious lesion (melanoma/BCC),basal cell carcinoma; basal cell carcinoma morpheiform; melanoma; solid cystic basal cell carcinoma,857,469,175,183,30
