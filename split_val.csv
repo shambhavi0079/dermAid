@@ -1,0 +1,139 @@
+md5,class,fitzpatrick_scale,status,label,url,path,group,y,strat
+a7174cde13b3afa0661a71f4b20cbd5e,vitiligo,5,ok,vitiligo,http://atlasdermatologico.com.br/img?imageId=7934,data/vitiligo/a7174cde13b3afa0661a71f4b20cbd5e.jpg,IV-VI,8,vitiligo_IV-VI
+151966ef80f25698a377df4ed52044ad,pityriasis_rosea,3,ok,,,data/pityriasis_rosea/151966ef80f25698a377df4ed52044ad.jpg,III,3,pityriasis_rosea_III
+ea2d3af76bbd9961ebd38d47af57ac47,melanoma_bcc,1,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=620,data/melanoma_bcc/ea2d3af76bbd9961ebd38d47af57ac47.jpg,I-II,2,melanoma_bcc_I-II
+c9256b9fa1fc0171692899d194bc4eac,vitiligo,5,ok,vitiligo,http://atlasdermatologico.com.br/img?imageId=7896,data/vitiligo/c9256b9fa1fc0171692899d194bc4eac.jpg,IV-VI,8,vitiligo_IV-VI
+23b55a045c5f88159ce54f69df645c5f,melanoma_bcc,4,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=571,data/melanoma_bcc/23b55a045c5f88159ce54f69df645c5f.jpg,IV-VI,2,melanoma_bcc_IV-VI
+0b459f372f8955a4fcd026210b56e5f9,seborrheic_dermatitis,5,ok,seborrheic dermatitis,http://atlasdermatologico.com.br/img?imageId=6701,data/seborrheic_dermatitis/0b459f372f8955a4fcd026210b56e5f9.jpg,IV-VI,6,seborrheic_dermatitis_IV-VI
+38314b015356c909d59ee5b8ac580fae,scabies,2,ok,,,data/scabies/38314b015356c909d59ee5b8ac580fae.jpg,I-II,5,scabies_I-II
+1b5597f6278cb11bd2b6c70943d5b64c,pityriasis_rosea,2,ok,,,data/pityriasis_rosea/1b5597f6278cb11bd2b6c70943d5b64c.jpg,I-II,3,pityriasis_rosea_I-II
+570aabc5c2a5d81cd9eb470fee156cd3,psoriasis,4,ok,,,data/psoriasis/570aabc5c2a5d81cd9eb470fee156cd3.jpg,IV-VI,4,psoriasis_IV-VI
+bdc965a4bb3c0109f2e8e0de113ddb5d,seborrheic_dermatitis,3,ok,seborrheic dermatitis,http://atlasdermatologico.com.br/img?imageId=6729,data/seborrheic_dermatitis/bdc965a4bb3c0109f2e8e0de113ddb5d.jpg,III,6,seborrheic_dermatitis_III
+fcc3d79d15d091165a4a9d56ca80e0b5,psoriasis,3,ok,,,data/psoriasis/fcc3d79d15d091165a4a9d56ca80e0b5.jpg,III,4,psoriasis_III
+b394018dd777aaf58edc5504b52ed1b7,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=541,data/melanoma_bcc/b394018dd777aaf58edc5504b52ed1b7.jpg,I-II,2,melanoma_bcc_I-II
+621e3bf338b5f526919f5987f0d593df,contact_dermatitis,4,ok,allergic contact dermatitis,http://atlasdermatologico.com.br/img?imageId=1155,data/contact_dermatitis/621e3bf338b5f526919f5987f0d593df.jpg,IV-VI,0,contact_dermatitis_IV-VI
+fe364375d4e205f8c09efba66dc42541,psoriasis,4,ok,,,data/psoriasis/fe364375d4e205f8c09efba66dc42541.jpg,IV-VI,4,psoriasis_IV-VI
+45d246bbee1268188e942606673d81b2,folliculitis,2,ok,,,data/folliculitis/45d246bbee1268188e942606673d81b2.jpg,I-II,1,folliculitis_I-II
+50d2783f31f7ce7433ea8b843275ab8c,scabies,4,ok,,,data/scabies/50d2783f31f7ce7433ea8b843275ab8c.jpg,IV-VI,5,scabies_IV-VI
+1d33a867f2bee5710e7cd33d77165355,pityriasis_rosea,4,ok,,,data/pityriasis_rosea/1d33a867f2bee5710e7cd33d77165355.jpg,IV-VI,3,pityriasis_rosea_IV-VI
+127b90b0392a0eb74decc9ae0f526821,pityriasis_rosea,2,ok,,,data/pityriasis_rosea/127b90b0392a0eb74decc9ae0f526821.jpg,I-II,3,pityriasis_rosea_I-II
+f1fd527885555a30fbadc477cca7e002,folliculitis,6,ok,,,data/folliculitis/f1fd527885555a30fbadc477cca7e002.jpg,IV-VI,1,folliculitis_IV-VI
+91551363eb838104c5bbea3e8cdc4535,pityriasis_rosea,4,ok,,,data/pityriasis_rosea/91551363eb838104c5bbea3e8cdc4535.jpg,IV-VI,3,pityriasis_rosea_IV-VI
+8fa5b2005cc0bfc63115a79d8dccd5a0,seborrheic_dermatitis,2,ok,seborrheic dermatitis,http://atlasdermatologico.com.br/img?imageId=6726,data/seborrheic_dermatitis/8fa5b2005cc0bfc63115a79d8dccd5a0.jpg,I-II,6,seborrheic_dermatitis_I-II
+34eb78207519afd3d4835e52a67218d5,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=646,data/melanoma_bcc/34eb78207519afd3d4835e52a67218d5.jpg,I-II,2,melanoma_bcc_I-II
+8d94801522438510b44bbfa73fd4a541,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=616,data/melanoma_bcc/8d94801522438510b44bbfa73fd4a541.jpg,I-II,2,melanoma_bcc_I-II
+79aaed87b0076030d5e6893bff164476,melanoma_bcc,5,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=568,data/melanoma_bcc/79aaed87b0076030d5e6893bff164476.jpg,IV-VI,2,melanoma_bcc_IV-VI
+bfcde0e7ae469d141290ba656c888492,folliculitis,3,ok,,,data/folliculitis/bfcde0e7ae469d141290ba656c888492.jpg,III,1,folliculitis_III
+01ba602def4506d8bfd5900cccd2ab4d,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=746,data/melanoma_bcc/01ba602def4506d8bfd5900cccd2ab4d.jpg,I-II,2,melanoma_bcc_I-II
+3f3e70feb23464150551836dfe3d4f7c,psoriasis,4,ok,,,data/psoriasis/3f3e70feb23464150551836dfe3d4f7c.jpg,IV-VI,4,psoriasis_IV-VI
+4f16d9597c033104a853d0196a87dc9c,folliculitis,3,ok,,,data/folliculitis/4f16d9597c033104a853d0196a87dc9c.jpg,III,1,folliculitis_III
+d4e34cb55c84345465f5e931ec4e014e,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=625,data/melanoma_bcc/d4e34cb55c84345465f5e931ec4e014e.jpg,I-II,2,melanoma_bcc_I-II
+b038031ca3676636d80212f1325ddca1,folliculitis,3,ok,,,data/folliculitis/b038031ca3676636d80212f1325ddca1.jpg,III,1,folliculitis_III
+2f1beec961a0f47a9226ec50a3e517d7,scabies,2,ok,,,data/scabies/2f1beec961a0f47a9226ec50a3e517d7.jpg,I-II,5,scabies_I-II
+a2314e281d529c2ca7e4058bdee394f8,vitiligo,2,ok,vitiligo,http://atlasdermatologico.com.br/img?imageId=7935,data/vitiligo/a2314e281d529c2ca7e4058bdee394f8.jpg,I-II,8,vitiligo
+b33df4d9395a2ece47ffb0df1fda85ee,psoriasis,4,ok,,,data/psoriasis/b33df4d9395a2ece47ffb0df1fda85ee.jpg,IV-VI,4,psoriasis_IV-VI
+cb5433945f059d1deb3a08837148e63a,contact_dermatitis,3,ok,allergic contact dermatitis,http://atlasdermatologico.com.br/img?imageId=1160,data/contact_dermatitis/cb5433945f059d1deb3a08837148e63a.jpg,III,0,contact_dermatitis_III
+b72ecde37774690b0e8996ff5b352a60,urticaria,4,ok,urticaria,http://atlasdermatologico.com.br/img?imageId=7786,data/urticaria/b72ecde37774690b0e8996ff5b352a60.jpg,IV-VI,7,urticaria_IV-VI
+084d223d5918ec2ddae37f2f8061e23c,melanoma_bcc,5,ok,melanoma,http://atlasdermatologico.com.br/img?imageId=4294,data/melanoma_bcc/084d223d5918ec2ddae37f2f8061e23c.jpg,IV-VI,2,melanoma_bcc_IV-VI
+9401a1beeb222b51fb77d35d9b6b57e4,urticaria,4,ok,urticaria,http://atlasdermatologico.com.br/img?imageId=7791,data/urticaria/9401a1beeb222b51fb77d35d9b6b57e4.jpg,IV-VI,7,urticaria_IV-VI
+ef5fa8bf809d32eba129b59ecebcbdf3,folliculitis,3,ok,,,data/folliculitis/ef5fa8bf809d32eba129b59ecebcbdf3.jpg,III,1,folliculitis_III
+25335e43a144c0bf16050fc213525035,psoriasis,2,ok,,,data/psoriasis/25335e43a144c0bf16050fc213525035.jpg,I-II,4,psoriasis_I-II
+34deac35a907f46e6d43b7bfb39fc00d,psoriasis,6,ok,,,data/psoriasis/34deac35a907f46e6d43b7bfb39fc00d.jpg,IV-VI,4,psoriasis_IV-VI
+6258560e40f1a3e959917f73432ed7bd,psoriasis,4,ok,,,data/psoriasis/6258560e40f1a3e959917f73432ed7bd.jpg,IV-VI,4,psoriasis_IV-VI
+6c2de2b2d4ad44e4c06a59026ab4547d,urticaria,3,ok,urticaria,http://atlasdermatologico.com.br/img?imageId=7793,data/urticaria/6c2de2b2d4ad44e4c06a59026ab4547d.jpg,III,7,urticaria_III
+37d78e9264b66edd9cd3e80587658e7f,pityriasis_rosea,2,ok,,,data/pityriasis_rosea/37d78e9264b66edd9cd3e80587658e7f.jpg,I-II,3,pityriasis_rosea_I-II
+570bb039a6f13ce828d8a1551623a513,melanoma_bcc,4,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=531,data/melanoma_bcc/570bb039a6f13ce828d8a1551623a513.jpg,IV-VI,2,melanoma_bcc_IV-VI
+0e802991cd0257f69f62adedb41152f8,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=664,data/melanoma_bcc/0e802991cd0257f69f62adedb41152f8.jpg,III,2,melanoma_bcc_III
+9ee17127331be5b1c1f2bdea846ee60f,melanoma_bcc,2,ok,melanoma,http://atlasdermatologico.com.br/img?imageId=4245,data/melanoma_bcc/9ee17127331be5b1c1f2bdea846ee60f.jpg,I-II,2,melanoma_bcc_I-II
+20135a88216aad60c409dc97dde06e73,folliculitis,4,ok,,,data/folliculitis/20135a88216aad60c409dc97dde06e73.jpg,IV-VI,1,folliculitis_IV-VI
+ddb15beb69fc4276b74a948a00eed2c8,melanoma_bcc,4,ok,melanoma,http://atlasdermatologico.com.br/img?imageId=4278,data/melanoma_bcc/ddb15beb69fc4276b74a948a00eed2c8.jpg,IV-VI,2,melanoma_bcc_IV-VI
+a949eef739550a512d89dc7faa87e251,pityriasis_rosea,5,ok,,,data/pityriasis_rosea/a949eef739550a512d89dc7faa87e251.jpg,IV-VI,3,pityriasis_rosea_IV-VI
+a68194563b25961b56b6666f83d348ab,urticaria,5,ok,urticaria pigmentosa,http://atlasdermatologico.com.br/img?imageId=7811,data/urticaria/a68194563b25961b56b6666f83d348ab.jpg,IV-VI,7,urticaria_IV-VI
+62def66062d6648a61d4003c4b8ddfd2,melanoma_bcc,4,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=739,data/melanoma_bcc/62def66062d6648a61d4003c4b8ddfd2.jpg,IV-VI,2,melanoma_bcc_IV-VI
+966ee4e919b56e4275755f9ec9cfc676,melanoma_bcc,4,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=655,data/melanoma_bcc/966ee4e919b56e4275755f9ec9cfc676.jpg,IV-VI,2,melanoma_bcc_IV-VI
+0a152642bc8270880808ab9477846866,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=545,data/melanoma_bcc/0a152642bc8270880808ab9477846866.jpg,III,2,melanoma_bcc_III
+8a975ed73a1d5c0440f81ab4597efe56,psoriasis,5,ok,,,data/psoriasis/8a975ed73a1d5c0440f81ab4597efe56.jpg,IV-VI,4,psoriasis_IV-VI
+1272154e6a1ed688eb3f53e5514241bb,contact_dermatitis,3,ok,allergic contact dermatitis,http://atlasdermatologico.com.br/img?imageId=1149,data/contact_dermatitis/1272154e6a1ed688eb3f53e5514241bb.jpg,III,0,contact_dermatitis_III
+40b9006b90679ab5560ebe3ce1a589a1,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=689,data/melanoma_bcc/40b9006b90679ab5560ebe3ce1a589a1.jpg,I-II,2,melanoma_bcc_I-II
+f974c0102afb36938c16aff5f61d15ad,scabies,3,ok,,,data/scabies/f974c0102afb36938c16aff5f61d15ad.jpg,III,5,scabies_III
+dfc849919c7f749a42f6059f927eb82f,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=597,data/melanoma_bcc/dfc849919c7f749a42f6059f927eb82f.jpg,I-II,2,melanoma_bcc_I-II
+d7d2accfc2047164b1aa504ea0f2011f,pityriasis_rosea,2,ok,,,data/pityriasis_rosea/d7d2accfc2047164b1aa504ea0f2011f.jpg,I-II,3,pityriasis_rosea_I-II
+e82cda3eeecc9ba74ba226cc1f8efc38,melanoma_bcc,1,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=631,data/melanoma_bcc/e82cda3eeecc9ba74ba226cc1f8efc38.jpg,I-II,2,melanoma_bcc_I-II
+aea45c549665a374df6967b1ff8ba3a2,scabies,5,ok,,,data/scabies/aea45c549665a374df6967b1ff8ba3a2.jpg,IV-VI,5,scabies_IV-VI
+6fc453ffb9f5d269e60a4f52fa0821b2,vitiligo,5,ok,vitiligo,http://atlasdermatologico.com.br/img?imageId=7903,data/vitiligo/6fc453ffb9f5d269e60a4f52fa0821b2.jpg,IV-VI,8,vitiligo_IV-VI
+4517c65b158e114b9f6326c027d5e0e7,melanoma_bcc,1,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=722,data/melanoma_bcc/4517c65b158e114b9f6326c027d5e0e7.jpg,I-II,2,melanoma_bcc_I-II
+28afe614de8205c795f8b6a7060ce5b6,contact_dermatitis,4,ok,allergic contact dermatitis,http://atlasdermatologico.com.br/img?imageId=1159,data/contact_dermatitis/28afe614de8205c795f8b6a7060ce5b6.jpg,IV-VI,0,contact_dermatitis_IV-VI
+e315766377e07b3a78c789f1ef6cf529,melanoma_bcc,5,ok,melanoma,http://atlasdermatologico.com.br/img?imageId=4310,data/melanoma_bcc/e315766377e07b3a78c789f1ef6cf529.jpg,IV-VI,2,melanoma_bcc_IV-VI
+8ab9e8d05a07e7a136cb20e694c4751c,psoriasis,5,ok,,,data/psoriasis/8ab9e8d05a07e7a136cb20e694c4751c.jpg,IV-VI,4,psoriasis_IV-VI
+c819e82dc15ddf2d0ceb08515f303123,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=659,data/melanoma_bcc/c819e82dc15ddf2d0ceb08515f303123.jpg,III,2,melanoma_bcc_III
+b28f3ad81381784f4b9ce0e42462c5ab,urticaria,3,ok,urticaria,http://atlasdermatologico.com.br/img?imageId=7788,data/urticaria/b28f3ad81381784f4b9ce0e42462c5ab.jpg,III,7,urticaria_III
+e20e23a5490f408a2d85edd58e397bcc,scabies,1,ok,,,data/scabies/e20e23a5490f408a2d85edd58e397bcc.jpg,I-II,5,scabies_I-II
+8d9ad72a8a0d9b79c4f9cccc8dddd113,scabies,2,ok,,,data/scabies/8d9ad72a8a0d9b79c4f9cccc8dddd113.jpg,I-II,5,scabies_I-II
+5d25c6673ea2d8b1268f9b644723843d,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=525,data/melanoma_bcc/5d25c6673ea2d8b1268f9b644723843d.jpg,III,2,melanoma_bcc_III
+45119bcf9dab198dfdfa04b14736c240,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=557,data/melanoma_bcc/45119bcf9dab198dfdfa04b14736c240.jpg,I-II,2,melanoma_bcc_I-II
+6b174a5db8261270d5620a19f78898c8,melanoma_bcc,6,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=728,data/melanoma_bcc/6b174a5db8261270d5620a19f78898c8.jpg,IV-VI,2,melanoma_bcc_IV-VI
+a4df5fa2bab38ee98922e0fbc586b93f,melanoma_bcc,5,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=645,data/melanoma_bcc/a4df5fa2bab38ee98922e0fbc586b93f.jpg,IV-VI,2,melanoma_bcc_IV-VI
+b908d78bd5547be7a6754de3e48d4b8a,pityriasis_rosea,4,ok,,,data/pityriasis_rosea/b908d78bd5547be7a6754de3e48d4b8a.jpg,IV-VI,3,pityriasis_rosea_IV-VI
+67c9271813f07f5311e2cb435a817403,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=628,data/melanoma_bcc/67c9271813f07f5311e2cb435a817403.jpg,I-II,2,melanoma_bcc_I-II
+6be528e219f8ce45c9782e2b05ae3c24,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=762,data/melanoma_bcc/6be528e219f8ce45c9782e2b05ae3c24.jpg,III,2,melanoma_bcc_III
+94310bc21dd4bf7c4d570c487439f2d2,contact_dermatitis,5,ok,allergic contact dermatitis,http://atlasdermatologico.com.br/img?imageId=1163,data/contact_dermatitis/94310bc21dd4bf7c4d570c487439f2d2.jpg,IV-VI,0,contact_dermatitis_IV-VI
+8befc3a0c8600e273977e3a8888a802f,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=517,data/melanoma_bcc/8befc3a0c8600e273977e3a8888a802f.jpg,I-II,2,melanoma_bcc_I-II
+7aada8a6a584d19381b83aa6aff96bd9,urticaria,4,ok,urticaria,http://atlasdermatologico.com.br/img?imageId=7770,data/urticaria/7aada8a6a584d19381b83aa6aff96bd9.jpg,IV-VI,7,urticaria_IV-VI
+af64774e30b2dc701e3f2a88348a78dc,melanoma_bcc,4,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=717,data/melanoma_bcc/af64774e30b2dc701e3f2a88348a78dc.jpg,IV-VI,2,melanoma_bcc_IV-VI
+8a4e2dbc99d93ca54c2c5331c6f63dac,scabies,3,ok,,,data/scabies/8a4e2dbc99d93ca54c2c5331c6f63dac.jpg,III,5,scabies_III
+8f00177862cb143ca7effe4d6f57a104,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=514,data/melanoma_bcc/8f00177862cb143ca7effe4d6f57a104.jpg,III,2,melanoma_bcc_III
+84b4418d304b771a9cc6b5201a6f4296,psoriasis,5,ok,,,data/psoriasis/84b4418d304b771a9cc6b5201a6f4296.jpg,IV-VI,4,psoriasis_IV-VI
+639dc42d14eab53c95bb384a1f6765e1,seborrheic_dermatitis,2,ok,seborrheic dermatitis,http://atlasdermatologico.com.br/img?imageId=6703,data/seborrheic_dermatitis/639dc42d14eab53c95bb384a1f6765e1.jpg,I-II,6,seborrheic_dermatitis_I-II
+156ed125eab624182be3e6304cd5d1ed,contact_dermatitis,2,ok,allergic contact dermatitis,http://atlasdermatologico.com.br/img?imageId=1156,data/contact_dermatitis/156ed125eab624182be3e6304cd5d1ed.jpg,I-II,0,contact_dermatitis_I-II
+4741e7522c50a9920560aab2e1baaf0d,folliculitis,2,ok,,,data/folliculitis/4741e7522c50a9920560aab2e1baaf0d.jpg,I-II,1,folliculitis_I-II
+c4a3ab0baf2698bb39d7637779b281bb,scabies,2,ok,,,data/scabies/c4a3ab0baf2698bb39d7637779b281bb.jpg,I-II,5,scabies_I-II
+580e439ae56e8a9a60b6d947be9d6c0c,seborrheic_dermatitis,4,ok,seborrheic dermatitis,http://atlasdermatologico.com.br/img?imageId=6728,data/seborrheic_dermatitis/580e439ae56e8a9a60b6d947be9d6c0c.jpg,IV-VI,6,seborrheic_dermatitis_IV-VI
+2a40e05f47c6754d9f2ba7707d8f5cde,melanoma_bcc,4,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=701,data/melanoma_bcc/2a40e05f47c6754d9f2ba7707d8f5cde.jpg,IV-VI,2,melanoma_bcc_IV-VI
+ee71a2faae114b91878f7460a0ce9d6f,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=594,data/melanoma_bcc/ee71a2faae114b91878f7460a0ce9d6f.jpg,I-II,2,melanoma_bcc_I-II
+ce6185287c4b9aabd353be048b379f22,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=660,data/melanoma_bcc/ce6185287c4b9aabd353be048b379f22.jpg,III,2,melanoma_bcc_III
+3b80d56d0603deb4bd18720d7082de56,scabies,3,ok,,,data/scabies/3b80d56d0603deb4bd18720d7082de56.jpg,III,5,scabies_III
+1777f6fd0393de037cc2185dda26e8e3,scabies,3,ok,,,data/scabies/1777f6fd0393de037cc2185dda26e8e3.jpg,III,5,scabies_III
+69b9562db671d286c92387b328fc15bb,psoriasis,5,ok,,,data/psoriasis/69b9562db671d286c92387b328fc15bb.jpg,IV-VI,4,psoriasis_IV-VI
+64ad852dc5e267ec279e02f7ec0b7307,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=725,data/melanoma_bcc/64ad852dc5e267ec279e02f7ec0b7307.jpg,III,2,melanoma_bcc_III
+bf0403884214daf1e41bdb522df8c8a1,scabies,3,ok,,,data/scabies/bf0403884214daf1e41bdb522df8c8a1.jpg,III,5,scabies_III
+0c2db62aa0467b60f08c9c1a57f072a6,seborrheic_dermatitis,3,ok,seborrheic dermatitis,http://atlasdermatologico.com.br/img?imageId=8536,data/seborrheic_dermatitis/0c2db62aa0467b60f08c9c1a57f072a6.jpg,III,6,seborrheic_dermatitis_III
+af98116844cc81ff8cceaaba707315af,melanoma_bcc,5,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=754,data/melanoma_bcc/af98116844cc81ff8cceaaba707315af.jpg,IV-VI,2,melanoma_bcc_IV-VI
+31ef1691003e2135a9e796254d596d64,melanoma_bcc,5,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=723,data/melanoma_bcc/31ef1691003e2135a9e796254d596d64.jpg,IV-VI,2,melanoma_bcc_IV-VI
+29a86d89608e63ccfc57b1e40c827ead,melanoma_bcc,4,ok,melanoma,http://atlasdermatologico.com.br/img?imageId=4314,data/melanoma_bcc/29a86d89608e63ccfc57b1e40c827ead.jpg,IV-VI,2,melanoma_bcc_IV-VI
+92f8f7f3126dbb65a601e1734fe4d8c8,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=743,data/melanoma_bcc/92f8f7f3126dbb65a601e1734fe4d8c8.jpg,I-II,2,melanoma_bcc_I-II
+9045c2fee05bab6d08b3d6eac6d64324,psoriasis,5,ok,,,data/psoriasis/9045c2fee05bab6d08b3d6eac6d64324.jpg,IV-VI,4,psoriasis_IV-VI
+16da44ca4bd3c77321401f8f4ae82138,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=684,data/melanoma_bcc/16da44ca4bd3c77321401f8f4ae82138.jpg,I-II,2,melanoma_bcc_I-II
+e6f1323dc02f7b5a36016b53020289e5,pityriasis_rosea,3,ok,,,data/pityriasis_rosea/e6f1323dc02f7b5a36016b53020289e5.jpg,III,3,pityriasis_rosea_III
+7e94b9c8e9ff83c756a2bb21327cde45,vitiligo,3,ok,vitiligo,http://atlasdermatologico.com.br/img?imageId=7905,data/vitiligo/7e94b9c8e9ff83c756a2bb21327cde45.jpg,III,8,vitiligo_III
+9286c12edea4dad4341f5070d37b4b8f,vitiligo,6,ok,vitiligo,http://atlasdermatologico.com.br/img?imageId=7900,data/vitiligo/9286c12edea4dad4341f5070d37b4b8f.jpg,IV-VI,8,vitiligo_IV-VI
+0d4fe1d80c6ba4ea06e5c2f90b093f22,folliculitis,3,ok,,,data/folliculitis/0d4fe1d80c6ba4ea06e5c2f90b093f22.jpg,III,1,folliculitis_III
+951300e7c91d96b37e90e00932a7722b,melanoma_bcc,1,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=603,data/melanoma_bcc/951300e7c91d96b37e90e00932a7722b.jpg,I-II,2,melanoma_bcc_I-II
+0c94e6ad7fa13c31e911a2bb3fd17ea5,folliculitis,4,ok,,,data/folliculitis/0c94e6ad7fa13c31e911a2bb3fd17ea5.jpg,IV-VI,1,folliculitis_IV-VI
+3070b01587b512cd82237be8b2f7db74,folliculitis,2,ok,,,data/folliculitis/3070b01587b512cd82237be8b2f7db74.jpg,I-II,1,folliculitis_I-II
+edf3ebb3f6a18cc37d0b69b4cc3613c6,folliculitis,2,ok,,,data/folliculitis/edf3ebb3f6a18cc37d0b69b4cc3613c6.jpg,I-II,1,folliculitis_I-II
+849d862189a58f44a063ee6ba1a80b1b,melanoma_bcc,5,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=560,data/melanoma_bcc/849d862189a58f44a063ee6ba1a80b1b.jpg,IV-VI,2,melanoma_bcc_IV-VI
+524aaebd1cc57cbc543f8f1c499615d4,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=580,data/melanoma_bcc/524aaebd1cc57cbc543f8f1c499615d4.jpg,III,2,melanoma_bcc_III
+728f4e10dbcbb4fb8cded661c3ec72e4,folliculitis,3,ok,,,data/folliculitis/728f4e10dbcbb4fb8cded661c3ec72e4.jpg,III,1,folliculitis_III
+8775da2a417d7f9f9732ac8967498ab6,scabies,1,ok,,,data/scabies/8775da2a417d7f9f9732ac8967498ab6.jpg,I-II,5,scabies_I-II
+8972c76e23d9f6d7c301532573961b99,melanoma_bcc,4,ok,melanoma,http://atlasdermatologico.com.br/img?imageId=4258,data/melanoma_bcc/8972c76e23d9f6d7c301532573961b99.jpg,IV-VI,2,melanoma_bcc_IV-VI
+edf35e6b539a3e45719abf48ea368744,melanoma_bcc,2,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=569,data/melanoma_bcc/edf35e6b539a3e45719abf48ea368744.jpg,I-II,2,melanoma_bcc_I-II
+4efda277537f97985cf44ced3ef94ff4,scabies,4,ok,,,data/scabies/4efda277537f97985cf44ced3ef94ff4.jpg,IV-VI,5,scabies_IV-VI
+3a99a5259471f5fee1d4db0d2067b413,melanoma_bcc,4,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=518,data/melanoma_bcc/3a99a5259471f5fee1d4db0d2067b413.jpg,IV-VI,2,melanoma_bcc_IV-VI
+8a556d859128eae840cd2c3650819e87,melanoma_bcc,4,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=758,data/melanoma_bcc/8a556d859128eae840cd2c3650819e87.jpg,IV-VI,2,melanoma_bcc_IV-VI
+5f1ed6de6a9110d7dc580a6a0312af63,pityriasis_rosea,4,ok,,,data/pityriasis_rosea/5f1ed6de6a9110d7dc580a6a0312af63.jpg,IV-VI,3,pityriasis_rosea_IV-VI
+7297014b0c70456e5bae9b3d0c846bfe,melanoma_bcc,3,ok,basal cell carcinoma,http://atlasdermatologico.com.br/img?imageId=661,data/melanoma_bcc/7297014b0c70456e5bae9b3d0c846bfe.jpg,III,2,melanoma_bcc_III
+a8ed8c9d35f6fac6ec0b697b7cb5b072,vitiligo,4,ok,vitiligo,http://atlasdermatologico.com.br/img?imageId=7923,data/vitiligo/a8ed8c9d35f6fac6ec0b697b7cb5b072.jpg,IV-VI,8,vitiligo_IV-VI
+051e5c8ce730d6a81961ca551c9fdb2a,melanoma_bcc,5,ok,melanoma,http://atlasdermatologico.com.br/img?imageId=4276,data/melanoma_bcc/051e5c8ce730d6a81961ca551c9fdb2a.jpg,IV-VI,2,melanoma_bcc_IV-VI
+194a3e344f32085e9e8e706bb92fd106,pityriasis_rosea,3,ok,,,data/pityriasis_rosea/194a3e344f32085e9e8e706bb92fd106.jpg,III,3,pityriasis_rosea_III
+23760f03d46ee88b3e83b4afd39532f8,scabies,2,ok,,,data/scabies/23760f03d46ee88b3e83b4afd39532f8.jpg,I-II,5,scabies_I-II
+aeec721bdc4094e13cfc48cdb942cb5c,folliculitis,5,ok,,,data/folliculitis/aeec721bdc4094e13cfc48cdb942cb5c.jpg,IV-VI,1,folliculitis_IV-VI
+685b9f31b2e9bf950d98d8542a955a27,psoriasis,2,ok,,,data/psoriasis/685b9f31b2e9bf950d98d8542a955a27.jpg,I-II,4,psoriasis_I-II
+a6d69d2d516920d48d998f5cf89697e6,psoriasis,5,ok,,,data/psoriasis/a6d69d2d516920d48d998f5cf89697e6.jpg,IV-VI,4,psoriasis_IV-VI
+fd48c48eeb9f68c1f4ab534b9b829e26,scabies,5,ok,,,data/scabies/fd48c48eeb9f68c1f4ab534b9b829e26.jpg,IV-VI,5,scabies_IV-VI
+6829f163f57d7b0d99900cb2df6055d8,pityriasis_rosea,5,ok,,,data/pityriasis_rosea/6829f163f57d7b0d99900cb2df6055d8.jpg,IV-VI,3,pityriasis_rosea_IV-VI
+37026d2d10471d637fb8a27e7dbfe55c,scabies,5,ok,,,data/scabies/37026d2d10471d637fb8a27e7dbfe55c.jpg,IV-VI,5,scabies_IV-VI
+ee72eaba80dd5e94d6af69e9c3a1bf7c,scabies,4,ok,,,data/scabies/ee72eaba80dd5e94d6af69e9c3a1bf7c.jpg,IV-VI,5,scabies_IV-VI
+ff413016377167a0a19563013b4a5a7e,pityriasis_rosea,4,ok,,,data/pityriasis_rosea/ff413016377167a0a19563013b4a5a7e.jpg,IV-VI,3,pityriasis_rosea_IV-VI
+2cdd5280c2c5286b4bf4fc63c9dcbefb,scabies,3,ok,,,data/scabies/2cdd5280c2c5286b4bf4fc63c9dcbefb.jpg,III,5,scabies_III
+3c1a230bdaac532a8b50a6612baff966,seborrheic_dermatitis,3,ok,seborrheic dermatitis,http://atlasdermatologico.com.br/img?imageId=6700,data/seborrheic_dermatitis/3c1a230bdaac532a8b50a6612baff966.jpg,III,6,seborrheic_dermatitis_III
+70758a12b61186edea167fbcf51c7598,melanoma_bcc,2,ok,melanoma,http://atlasdermatologico.com.br/img?imageId=4281,data/melanoma_bcc/70758a12b61186edea167fbcf51c7598.jpg,I-II,2,melanoma_bcc_I-II

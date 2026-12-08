@@ -1,0 +1,17 @@
+run,,group,n,accuracy,ci_low,ci_high
+mixed_atlas,0,ALL,138,0.826,0.761,0.884
+mixed_atlas,1,I-II,31,0.806,0.645,0.935
+mixed_atlas,2,III,40,0.925,0.825,1.0
+mixed_atlas,3,IV-VI,67,0.776,0.672,0.866
+mixed_scin,0,ALL,200,0.465,0.395,0.53
+mixed_scin,1,I-II,83,0.41,0.301,0.518
+mixed_scin,2,III,75,0.493,0.387,0.613
+mixed_scin,3,IV-VI,42,0.524,0.357,0.667
+old_atlas,0,ALL,138,0.833,0.768,0.891
+old_atlas,1,I-II,31,0.839,0.71,0.968
+old_atlas,2,III,40,0.875,0.75,0.975
+old_atlas,3,IV-VI,67,0.806,0.701,0.896
+old_scin,0,ALL,200,0.26,0.205,0.32
+old_scin,1,I-II,83,0.157,0.084,0.241
+old_scin,2,III,75,0.36,0.253,0.467
+old_scin,3,IV-VI,42,0.286,0.167,0.429

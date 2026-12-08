@@ -1,0 +1,161 @@
+label,I-II,III,IV-VI,total
+Eczema,165,103,83,351
+Allergic Contact Dermatitis,103,68,42,213
+Urticaria,69,56,40,165
+Insect Bite,72,46,16,134
+Folliculitis,37,35,27,99
+Psoriasis,22,24,12,58
+Tinea,21,23,14,58
+Herpes Zoster,15,26,10,51
+Acne,17,17,14,48
+Herpes Simplex,20,11,16,47
+Pigmented purpuric eruption,20,20,4,44
+"Acute dermatitis, NOS",9,22,5,36
+Impetigo,20,10,6,36
+Pityriasis rosea,17,3,13,33
+Tinea Versicolor,10,14,8,32
+Irritant Contact Dermatitis,11,13,7,31
+O/E - ecchymoses present,16,8,2,26
+Keratosis pilaris,12,2,9,23
+Leukocytoclastic Vasculitis,9,10,3,22
+Rosacea,19,1,2,22
+Lichen Simplex Chronicus,6,7,8,21
+Drug Rash,7,6,7,20
+Purpura,4,6,7,17
+Molluscum Contagiosum,8,4,5,17
+Granuloma annulare,1,10,5,16
+Lichen planus/lichenoid eruption,3,5,8,16
+Hypersensitivity,9,3,3,15
+"Chronic dermatitis, NOS",0,1,14,15
+Photodermatitis,10,1,2,13
+Perioral Dermatitis,7,4,2,13
+Acute and chronic dermatitis,2,4,6,12
+Seborrheic Dermatitis,9,1,2,12
+Prurigo nodularis,1,5,4,10
+Miliaria,2,4,4,10
+"Abrasion, scrape, or scab",7,1,2,10
+Viral Exanthem,7,3,0,10
+Verruca vulgaris,2,4,4,10
+Abscess,2,2,5,9
+Stasis Dermatitis,4,4,1,9
+Scar Condition,0,5,4,9
+CD - Contact dermatitis,8,0,0,8
+SCC/SCCIS,6,2,0,8
+Cutaneous lupus,3,3,2,8
+Scabies,2,3,2,7
+Cellulitis,4,3,0,7
+Infected eczema,2,1,3,6
+Ecthyma,2,2,2,6
+Intertrigo,3,2,1,6
+Confluent and reticulate papillomatosis,0,3,3,6
+SK/ISK,3,0,3,6
+Superficial wound of body region,5,1,0,6
+Lichen nitidus,2,1,3,6
+Erythema multiforme,0,4,2,6
+Post-Inflammatory hyperpigmentation,0,0,5,5
+Actinic Keratosis,5,0,0,5
+Erythema ab igne,2,1,2,5
+Hemangioma,5,0,0,5
+Livedo reticularis,1,2,2,5
+Inflicted skin lesions,5,0,0,5
+Hidradenitis,1,1,2,4
+Candida intertrigo,2,1,1,4
+Basal Cell Carcinoma,3,1,0,4
+Geographic tongue,0,2,2,4
+Cyst,1,0,3,4
+O/E - petechiae on skin,2,2,0,4
+Onychomycosis,0,3,1,4
+Xerosis,2,1,1,4
+Bullous Pemphigoid,2,0,1,3
+Lichen spinulosus,1,0,2,3
+Lichen striatus,1,0,2,3
+Burn of skin,2,0,1,3
+Paronychia,1,0,2,3
+Remove from labeling tool,1,2,0,3
+Melanocytic Nevus,2,1,0,3
+Melasma,0,1,1,2
+Venous Stasis Ulcer,0,2,0,2
+Cutaneous larva migrans,1,0,1,2
+Cutaneous T Cell Lymphoma,1,0,1,2
+Erythema nodosum,0,2,0,2
+Annular erythema,2,0,0,2
+Acanthosis nigricans,0,1,1,2
+Animal bite - wound,0,2,0,2
+Milia,0,0,2,2
+Pityriasis lichenoides,0,1,1,2
+Perforating dermatosis,1,0,1,2
+Lichenified eczematous dermatitis,1,0,1,2
+O/E - petechiae present,2,0,0,2
+Morphea/Scleroderma,1,1,0,2
+Koebner phenomenon,2,0,0,2
+Idiopathic guttate hypomelanosis,0,0,2,2
+Hand foot and mouth disease,2,0,0,2
+AKV - Acrokeratosis verruciformis,0,1,0,1
+Acute constitutional eczema,1,0,0,1
+Acute-on-chronic dyshidrotic eczema of hands,0,0,1,1
+Agminate folliculitis,1,0,0,1
+Actinic granuloma,1,0,0,1
+Clavus,0,1,0,1
+Chilblain,0,1,0,1
+Chicken pox exanthem,1,0,0,1
+Cheilitis,0,0,1,1
+B-Cell Cutaneous Lymphoma,1,0,0,1
+Arsenical keratosis,0,0,1,1
+Blister,1,0,0,1
+Amyloidosis of skin,0,1,0,1
+Acne urticata,0,1,0,1
+Acne keloidalis,1,0,0,1
+Keratolysis exfoliativa,1,0,0,1
+Inverse psoriasis,0,1,0,1
+Hyperpigmentation,0,0,1,1
+Lichen sclerosus,0,0,1,1
+Leukonychia,1,0,0,1
+Knuckle pads,0,0,1,1
+Eruptive xanthoma,0,1,0,1
+Epidermal nevus,0,0,1,1
+Deep fungal infection,0,1,0,1
+Dermatofibroma,0,0,1,1
+"Contact dermatitis, NOS",1,0,0,1
+Contact dermatitis caused by Rhus diversiloba,0,0,1,1
+Condyloma acuminatum,1,0,0,1
+Cutaneous sarcoidosis,0,0,1,1
+Foot ulcer,0,0,1,1
+Erythema dyschromicum perstans,0,0,1,1
+Erythema gyratum repens,0,0,1,1
+Erythema migrans,0,0,1,1
+Grover's disease,1,0,0,1
+Foreign body reaction of the skin,0,1,0,1
+HK - Hyperkeratosis,1,0,0,1
+Hemosiderin pigmentation of skin due to venous insufficiency,0,0,1,1
+Lymphangioma,1,0,0,1
+Localized skin infection,1,0,0,1
+Local infection of wound,0,0,1,1
+Lichenoid myxedema,0,1,0,1
+Lichenified eczema,0,0,1,1
+Poikiloderma,1,0,0,1
+Post-Inflammatory hypopigmentation,0,0,1,1
+Poisoning by nematocyst,1,0,0,1
+Morbilliform eruption,1,0,0,1
+O/E - pustules,1,0,0,1
+Onychodystrophy,0,1,0,1
+Majocchi granuloma,0,0,1,1
+On examination - follicular pustules,0,1,0,1
+Pemphigus vulgaris,0,0,1,1
+Phytophotodermatitis,0,1,0,1
+Pincer nail deformity,0,0,1,1
+Prurigo,0,1,0,1
+Pressure ulcer,0,0,1,1
+Skin lesion in drug addict,0,1,0,1
+Rheumatoid nodule,0,0,1,1
+Pyogenic granuloma,1,0,0,1
+Skin ulcer,1,0,0,1
+Skin infection,1,0,0,1
+TMEP - telangiectasia macularis eruptiva perstans,1,0,0,1
+Varicose veins of lower extremity,0,1,0,1
+Traumatic ulcer,0,1,0,1
+Traumatic petechiae,1,0,0,1
+Syphilis,1,0,0,1
+Vasculitis of the skin,0,1,0,1
+Vitiligo,0,0,1,1
+unilateral laterothoracic exanthem,0,1,0,1
+wound/abrasion,1,0,0,1

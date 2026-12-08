@@ -1,0 +1,569 @@
+case_id,image_path,ground_truth,skin_type,label_weight
+-1033431645373513522,scin_images\Urticaria\-1033431645373513522.jpg,Urticaria,FST3,1.0
+-106405243948208551,scin_images\Urticaria\-106405243948208551.jpg,Urticaria,FST2,0.67
+-1101392520794914783,scin_images\Pityriasis_rosea\-1101392520794914783.jpg,Pityriasis rosea,FST1,0.67
+-113091225230567987,scin_images\Urticaria\-113091225230567987.jpg,Urticaria,FST2,0.55
+-1137468110374856758,scin_images\Urticaria\-1137468110374856758.jpg,Urticaria,FST3,0.67
+-1214152415217842430,scin_images\Psoriasis\-1214152415217842430.jpg,Psoriasis,FST4,1.0
+-1306019410543480387,scin_images\Urticaria\-1306019410543480387.jpg,Urticaria,FST5,1.0
+-1410373638686722492,scin_images\Allergic_Contact_Dermatitis\-1410373638686722492.jpg,Allergic Contact Dermatitis,FST2,0.55
+-1421944459823256225,scin_images\Urticaria\-1421944459823256225.jpg,Urticaria,FST1,0.54
+-1479210190623557731,scin_images\Allergic_Contact_Dermatitis\-1479210190623557731.jpg,Allergic Contact Dermatitis,FST3,0.5
+-1493032202640361702,scin_images\Allergic_Contact_Dermatitis\-1493032202640361702.jpg,Allergic Contact Dermatitis,FST2,1.0
+-1502911455314184658,scin_images\Allergic_Contact_Dermatitis\-1502911455314184658.jpg,Allergic Contact Dermatitis,FST2,0.5
+-1571750243156555704,scin_images\Urticaria\-1571750243156555704.jpg,Urticaria,FST3,0.67
+-158089738637053724,scin_images\Urticaria\-158089738637053724.jpg,Urticaria,FST3,1.0
+-1588895591454796436,scin_images\Allergic_Contact_Dermatitis\-1588895591454796436.jpg,Allergic Contact Dermatitis,FST2,0.53
+-1607687872846341789,scin_images\Allergic_Contact_Dermatitis\-1607687872846341789.jpg,Allergic Contact Dermatitis,FST4,0.55
+-1642983824354302525,scin_images\Psoriasis\-1642983824354302525.jpg,Psoriasis,FST3,0.55
+-1659559780402537085,scin_images\Urticaria\-1659559780402537085.jpg,Urticaria,FST2,1.0
+-1694584375310842794,scin_images\Allergic_Contact_Dermatitis\-1694584375310842794.jpg,Allergic Contact Dermatitis,FST3,1.0
+-1739997494738345481,scin_images\Allergic_Contact_Dermatitis\-1739997494738345481.jpg,Allergic Contact Dermatitis,FST2,0.67
+-1786703330234763729,scin_images\Allergic_Contact_Dermatitis\-1786703330234763729.jpg,Allergic Contact Dermatitis,FST3,0.5
+-1788764528155359436,scin_images\Allergic_Contact_Dermatitis\-1788764528155359436.jpg,Allergic Contact Dermatitis,FST4,0.5
+-1800345024210002541,scin_images\Urticaria\-1800345024210002541.jpg,Urticaria,FST4,1.0
+-1817070931922324358,scin_images\Allergic_Contact_Dermatitis\-1817070931922324358.jpg,Allergic Contact Dermatitis,FST2,1.0
+-1822381819381484229,scin_images\Urticaria\-1822381819381484229.jpg,Urticaria,FST5,0.67
+-1829868329489860851,scin_images\Urticaria\-1829868329489860851.jpg,Urticaria,FST3,0.67
+-183496694001647318,scin_images\Pityriasis_rosea\-183496694001647318.jpg,Pityriasis rosea,FST5,0.67
+-1849137245283207036,scin_images\Urticaria\-1849137245283207036.jpg,Urticaria,FST5,0.5
+-1868963273118308625,scin_images\Allergic_Contact_Dermatitis\-1868963273118308625.jpg,Allergic Contact Dermatitis,FST2,0.55
+-1913879392504838169,scin_images\Folliculitis\-1913879392504838169.jpg,Folliculitis,FST5,0.5
+-1937936622693861461,scin_images\Folliculitis\-1937936622693861461.jpg,Folliculitis,FST3,0.55
+-1964801097019886136,scin_images\Psoriasis\-1964801097019886136.jpg,Psoriasis,FST4,1.0
+-2005856048520510588,scin_images\Folliculitis\-2005856048520510588.jpg,Folliculitis,FST3,0.5
+-2040254933737839525,scin_images\Pityriasis_rosea\-2040254933737839525.jpg,Pityriasis rosea,FST3,0.55
+-2049849437326613803,scin_images\Psoriasis\-2049849437326613803.jpg,Psoriasis,FST2,0.55
+-2051363250643774652,scin_images\Folliculitis\-2051363250643774652.jpg,Folliculitis,FST4,0.67
+-2056172001267710981,scin_images\Folliculitis\-2056172001267710981.jpg,Folliculitis,FST2,0.55
+-2088606867004492139,scin_images\Allergic_Contact_Dermatitis\-2088606867004492139.jpg,Allergic Contact Dermatitis,FST1,0.5
+-2095672275036950296,scin_images\Folliculitis\-2095672275036950296.jpg,Folliculitis,FST2,0.5
+-2110024220741452514,scin_images\Folliculitis\-2110024220741452514.jpg,Folliculitis,FST1,1.0
+-2281932453725824253,scin_images\Folliculitis\-2281932453725824253.jpg,Folliculitis,FST3,1.0
+-2334340205139353264,scin_images\Allergic_Contact_Dermatitis\-2334340205139353264.jpg,Allergic Contact Dermatitis,FST4,0.5
+-2335552197652995912,scin_images\Urticaria\-2335552197652995912.jpg,Urticaria,FST2,0.5
+-2352425788018254497,scin_images\Allergic_Contact_Dermatitis\-2352425788018254497.jpg,Allergic Contact Dermatitis,FST2,0.5
+-2385705523120200972,scin_images\Urticaria\-2385705523120200972.jpg,Urticaria,FST3,0.55
+-2400802139054066549,scin_images\Pityriasis_rosea\-2400802139054066549.jpg,Pityriasis rosea,FST5,0.55
+-2407319126554877039,scin_images\Allergic_Contact_Dermatitis\-2407319126554877039.jpg,Allergic Contact Dermatitis,FST3,0.55
+-2409845719071941216,scin_images\Pityriasis_rosea\-2409845719071941216.jpg,Pityriasis rosea,FST4,0.67
+-2420670963295906064,scin_images\Allergic_Contact_Dermatitis\-2420670963295906064.jpg,Allergic Contact Dermatitis,FST3,1.0
+-2451133106015456592,scin_images\Folliculitis\-2451133106015456592.jpg,Folliculitis,FST3,0.67
+-2464680763548612114,scin_images\Pityriasis_rosea\-2464680763548612114.jpg,Pityriasis rosea,FST4,1.0
+-2483075134447987416,scin_images\Allergic_Contact_Dermatitis\-2483075134447987416.jpg,Allergic Contact Dermatitis,FST1,1.0
+-250190786256081369,scin_images\Urticaria\-250190786256081369.jpg,Urticaria,FST2,0.55
+-260055633387024300,scin_images\Psoriasis\-260055633387024300.jpg,Psoriasis,FST2,0.67
+-2642926552616181779,scin_images\Urticaria\-2642926552616181779.jpg,Urticaria,FST4,1.0
+-2656805594284374401,scin_images\Urticaria\-2656805594284374401.jpg,Urticaria,FST2,0.68
+-2717895272468835477,scin_images\Allergic_Contact_Dermatitis\-2717895272468835477.jpg,Allergic Contact Dermatitis,FST2,0.5
+-2758674668179597959,scin_images\Folliculitis\-2758674668179597959.jpg,Folliculitis,FST2,1.0
+-2890762660858104434,scin_images\Urticaria\-2890762660858104434.jpg,Urticaria,FST1,1.0
+-290702021969414444,scin_images\Psoriasis\-290702021969414444.jpg,Psoriasis,FST2,0.55
+-2916489668261295734,scin_images\Allergic_Contact_Dermatitis\-2916489668261295734.jpg,Allergic Contact Dermatitis,FST2,0.5
+-2973283610329180012,scin_images\Allergic_Contact_Dermatitis\-2973283610329180012.jpg,Allergic Contact Dermatitis,FST2,0.67
+-2986702064294375651,scin_images\Allergic_Contact_Dermatitis\-2986702064294375651.jpg,Allergic Contact Dermatitis,FST3,1.0
+-300631213208811602,scin_images\Allergic_Contact_Dermatitis\-300631213208811602.jpg,Allergic Contact Dermatitis,FST2,0.55
+-3051547885479914363,scin_images\Urticaria\-3051547885479914363.jpg,Urticaria,FST2,0.55
+-3055300247709269077,scin_images\Allergic_Contact_Dermatitis\-3055300247709269077.jpg,Allergic Contact Dermatitis,FST2,1.0
+-3061907967183722226,scin_images\Psoriasis\-3061907967183722226.jpg,Psoriasis,FST3,0.67
+-3118973063707390397,scin_images\Urticaria\-3118973063707390397.jpg,Urticaria,FST6,0.67
+-3239313504364543357,scin_images\Urticaria\-3239313504364543357.jpg,Urticaria,FST2,1.0
+-3247544067658330427,scin_images\Folliculitis\-3247544067658330427.jpg,Folliculitis,FST2,0.67
+-3258250159325961476,scin_images\Urticaria\-3258250159325961476.jpg,Urticaria,FST2,0.55
+-3280224626565056516,scin_images\Psoriasis\-3280224626565056516.jpg,Psoriasis,FST1,0.69
+-3285402640896594530,scin_images\Psoriasis\-3285402640896594530.jpg,Psoriasis,FST3,0.67
+-3313654553366162946,scin_images\Folliculitis\-3313654553366162946.jpg,Folliculitis,FST4,1.0
+-334225504013808742,scin_images\Folliculitis\-334225504013808742.jpg,Folliculitis,FST4,1.0
+-3370840101593153446,scin_images\Allergic_Contact_Dermatitis\-3370840101593153446.jpg,Allergic Contact Dermatitis,FST4,0.67
+-3406507834674402591,scin_images\Allergic_Contact_Dermatitis\-3406507834674402591.jpg,Allergic Contact Dermatitis,FST3,1.0
+-341609823223596940,scin_images\Allergic_Contact_Dermatitis\-341609823223596940.jpg,Allergic Contact Dermatitis,FST2,0.55
+-3453153335285314118,scin_images\Folliculitis\-3453153335285314118.jpg,Folliculitis,FST2,0.62
+-3465753245040059951,scin_images\Allergic_Contact_Dermatitis\-3465753245040059951.jpg,Allergic Contact Dermatitis,FST2,0.67
+-3470196516751945643,scin_images\Allergic_Contact_Dermatitis\-3470196516751945643.jpg,Allergic Contact Dermatitis,FST1,0.67
+-3497222674396757813,scin_images\Allergic_Contact_Dermatitis\-3497222674396757813.jpg,Allergic Contact Dermatitis,FST2,0.55
+-3510347072927539298,scin_images\Allergic_Contact_Dermatitis\-3510347072927539298.jpg,Allergic Contact Dermatitis,FST3,0.67
+-3518002750956766874,scin_images\Allergic_Contact_Dermatitis\-3518002750956766874.jpg,Allergic Contact Dermatitis,FST2,0.57
+-3534410300979499809,scin_images\Urticaria\-3534410300979499809.jpg,Urticaria,FST2,0.55
+-3578376751237941734,scin_images\Psoriasis\-3578376751237941734.jpg,Psoriasis,FST1,0.51
+-3643248167198411501,scin_images\Urticaria\-3643248167198411501.jpg,Urticaria,FST3,0.67
+-3674218230973070176,scin_images\Urticaria\-3674218230973070176.jpg,Urticaria,FST3,1.0
+-3706986546510711962,scin_images\Folliculitis\-3706986546510711962.jpg,Folliculitis,FST1,0.5
+-3709647468490574581,scin_images\Allergic_Contact_Dermatitis\-3709647468490574581.jpg,Allergic Contact Dermatitis,FST4,0.5
+-3740291905094527133,scin_images\Folliculitis\-3740291905094527133.jpg,Folliculitis,FST4,0.63
+-3768594983498155183,scin_images\Urticaria\-3768594983498155183.jpg,Urticaria,FST2,1.0
+-3810890554448335645,scin_images\Allergic_Contact_Dermatitis\-3810890554448335645.jpg,Allergic Contact Dermatitis,FST4,0.5
+-3837747594652952379,scin_images\Urticaria\-3837747594652952379.jpg,Urticaria,FST3,1.0
+-3850165856889995124,scin_images\Allergic_Contact_Dermatitis\-3850165856889995124.jpg,Allergic Contact Dermatitis,FST2,0.67
+-388844336225584167,scin_images\Urticaria\-388844336225584167.jpg,Urticaria,FST2,1.0
+-3942913842354643977,scin_images\Urticaria\-3942913842354643977.jpg,Urticaria,FST1,0.55
+-3944824307861448611,scin_images\Urticaria\-3944824307861448611.jpg,Urticaria,FST4,1.0
+-4032921157387474723,scin_images\Allergic_Contact_Dermatitis\-4032921157387474723.jpg,Allergic Contact Dermatitis,FST2,1.0
+-408534567856996060,scin_images\Allergic_Contact_Dermatitis\-408534567856996060.jpg,Allergic Contact Dermatitis,FST4,0.67
+-4100557201656682452,scin_images\Allergic_Contact_Dermatitis\-4100557201656682452.jpg,Allergic Contact Dermatitis,FST3,0.55
+-4145869293540657966,scin_images\Psoriasis\-4145869293540657966.jpg,Psoriasis,FST5,0.5
+-4154592516831070190,scin_images\Allergic_Contact_Dermatitis\-4154592516831070190.jpg,Allergic Contact Dermatitis,FST2,0.55
+-4164508719774231343,scin_images\Allergic_Contact_Dermatitis\-4164508719774231343.jpg,Allergic Contact Dermatitis,FST3,1.0
+-4188278916483896062,scin_images\Allergic_Contact_Dermatitis\-4188278916483896062.jpg,Allergic Contact Dermatitis,FST1,1.0
+-4189733889619361017,scin_images\Allergic_Contact_Dermatitis\-4189733889619361017.jpg,Allergic Contact Dermatitis,FST3,0.55
+-4232149005208991014,scin_images\Folliculitis\-4232149005208991014.jpg,Folliculitis,FST4,1.0
+-4291551911510839745,scin_images\Psoriasis\-4291551911510839745.jpg,Psoriasis,FST1,0.67
+-4387143312637861149,scin_images\Urticaria\-4387143312637861149.jpg,Urticaria,FST4,0.5
+-4397657140639303942,scin_images\Urticaria\-4397657140639303942.jpg,Urticaria,FST4,0.55
+-4398363943957964326,scin_images\Allergic_Contact_Dermatitis\-4398363943957964326.jpg,Allergic Contact Dermatitis,FST2,1.0
+-4429934516902201548,scin_images\Urticaria\-4429934516902201548.jpg,Urticaria,FST2,0.55
+-4468098387570779759,scin_images\Urticaria\-4468098387570779759.jpg,Urticaria,FST1,0.67
+-452822633947944015,scin_images\Psoriasis\-452822633947944015.jpg,Psoriasis,FST3,0.55
+-4535125822193885469,scin_images\Folliculitis\-4535125822193885469.jpg,Folliculitis,FST2,0.67
+-4550841138827406706,scin_images\Allergic_Contact_Dermatitis\-4550841138827406706.jpg,Allergic Contact Dermatitis,FST3,0.55
+-4584149572849454443,scin_images\Urticaria\-4584149572849454443.jpg,Urticaria,FST2,1.0
+-4591973246540178243,scin_images\Allergic_Contact_Dermatitis\-4591973246540178243.jpg,Allergic Contact Dermatitis,FST2,0.55
+-4593099640126869162,scin_images\Allergic_Contact_Dermatitis\-4593099640126869162.jpg,Allergic Contact Dermatitis,FST3,0.55
+-4605740019003216427,scin_images\Allergic_Contact_Dermatitis\-4605740019003216427.jpg,Allergic Contact Dermatitis,FST3,0.67
+-4653273001465848884,scin_images\Urticaria\-4653273001465848884.jpg,Urticaria,FST4,1.0
+-4681186898904271014,scin_images\Folliculitis\-4681186898904271014.jpg,Folliculitis,FST2,1.0
+-4695767486983535562,scin_images\Folliculitis\-4695767486983535562.jpg,Folliculitis,FST3,1.0
+-4696067359335613302,scin_images\Psoriasis\-4696067359335613302.jpg,Psoriasis,FST1,1.0
+-4744299817383430367,scin_images\Folliculitis\-4744299817383430367.jpg,Folliculitis,FST3,0.67
+-4802790114654552929,scin_images\Folliculitis\-4802790114654552929.jpg,Folliculitis,FST4,0.5
+-4816190827733499113,scin_images\Urticaria\-4816190827733499113.jpg,Urticaria,FST2,0.78
+-4822715071143691421,scin_images\Allergic_Contact_Dermatitis\-4822715071143691421.jpg,Allergic Contact Dermatitis,FST2,0.57
+-4871463085330828436,scin_images\Urticaria\-4871463085330828436.jpg,Urticaria,FST4,1.0
+-4880307647101444385,scin_images\Folliculitis\-4880307647101444385.jpg,Folliculitis,FST3,0.67
+-488576905143143801,scin_images\Urticaria\-488576905143143801.jpg,Urticaria,FST3,0.5
+-4887066468139767481,scin_images\Urticaria\-4887066468139767481.jpg,Urticaria,FST2,1.0
+-4919518317184666095,scin_images\Allergic_Contact_Dermatitis\-4919518317184666095.jpg,Allergic Contact Dermatitis,FST3,1.0
+-4961646511590674396,scin_images\Urticaria\-4961646511590674396.jpg,Urticaria,FST3,1.0
+-500789885194928068,scin_images\Psoriasis\-500789885194928068.jpg,Psoriasis,FST3,1.0
+-5058842874926432041,scin_images\Allergic_Contact_Dermatitis\-5058842874926432041.jpg,Allergic Contact Dermatitis,FST2,0.5
+-5071157440606890983,scin_images\Folliculitis\-5071157440606890983.jpg,Folliculitis,FST2,0.55
+-5105487467995336377,scin_images\Allergic_Contact_Dermatitis\-5105487467995336377.jpg,Allergic Contact Dermatitis,FST4,0.67
+-5106794152421526192,scin_images\Folliculitis\-5106794152421526192.jpg,Folliculitis,FST2,1.0
+-5200291437205241079,scin_images\Allergic_Contact_Dermatitis\-5200291437205241079.jpg,Allergic Contact Dermatitis,FST4,0.67
+-5242570046602320422,scin_images\Urticaria\-5242570046602320422.jpg,Urticaria,FST2,1.0
+-5243473738898827493,scin_images\Allergic_Contact_Dermatitis\-5243473738898827493.jpg,Allergic Contact Dermatitis,FST3,1.0
+-525038500404864710,scin_images\Allergic_Contact_Dermatitis\-525038500404864710.jpg,Allergic Contact Dermatitis,FST1,1.0
+-5257206505787653259,scin_images\Psoriasis\-5257206505787653259.jpg,Psoriasis,FST2,0.67
+-5299077080131243213,scin_images\Urticaria\-5299077080131243213.jpg,Urticaria,FST4,1.0
+-5304767659040347157,scin_images\Allergic_Contact_Dermatitis\-5304767659040347157.jpg,Allergic Contact Dermatitis,FST2,0.57
+-5325265352903772815,scin_images\Allergic_Contact_Dermatitis\-5325265352903772815.jpg,Allergic Contact Dermatitis,FST4,0.67
+-5424985950276316702,scin_images\Urticaria\-5424985950276316702.jpg,Urticaria,FST3,1.0
+-5436299448948641231,scin_images\Folliculitis\-5436299448948641231.jpg,Folliculitis,FST3,1.0
+-5445635512043056192,scin_images\Allergic_Contact_Dermatitis\-5445635512043056192.jpg,Allergic Contact Dermatitis,FST3,0.55
+-5460662618660534242,scin_images\Allergic_Contact_Dermatitis\-5460662618660534242.jpg,Allergic Contact Dermatitis,FST2,0.55
+-5524949942134680196,scin_images\Folliculitis\-5524949942134680196.jpg,Folliculitis,FST4,1.0
+-5675058813348276029,scin_images\Folliculitis\-5675058813348276029.jpg,Folliculitis,FST3,1.0
+-568039900165942102,scin_images\Allergic_Contact_Dermatitis\-568039900165942102.jpg,Allergic Contact Dermatitis,FST4,0.67
+-568386322973258434,scin_images\Psoriasis\-568386322973258434.jpg,Psoriasis,FST3,1.0
+-5715460582418154283,scin_images\Urticaria\-5715460582418154283.jpg,Urticaria,FST3,0.67
+-572517059882935189,scin_images\Allergic_Contact_Dermatitis\-572517059882935189.jpg,Allergic Contact Dermatitis,FST3,0.5
+-577186913707847828,scin_images\Urticaria\-577186913707847828.jpg,Urticaria,FST4,1.0
+-5781127683500413767,scin_images\Allergic_Contact_Dermatitis\-5781127683500413767.jpg,Allergic Contact Dermatitis,FST3,1.0
+-5830755717212226400,scin_images\Allergic_Contact_Dermatitis\-5830755717212226400.jpg,Allergic Contact Dermatitis,FST3,0.55
+-5863256407851897110,scin_images\Allergic_Contact_Dermatitis\-5863256407851897110.jpg,Allergic Contact Dermatitis,FST4,1.0
+-5870484252477872901,scin_images\Psoriasis\-5870484252477872901.jpg,Psoriasis,FST3,0.67
+-5913922383533072974,scin_images\Folliculitis\-5913922383533072974.jpg,Folliculitis,FST4,0.67
+-5946926520681878281,scin_images\Allergic_Contact_Dermatitis\-5946926520681878281.jpg,Allergic Contact Dermatitis,FST2,1.0
+-6020814934897747901,scin_images\Pityriasis_rosea\-6020814934897747901.jpg,Pityriasis rosea,FST4,0.71
+-6039007012923042838,scin_images\Urticaria\-6039007012923042838.jpg,Urticaria,FST2,1.0
+-6049050576669625141,scin_images\Allergic_Contact_Dermatitis\-6049050576669625141.jpg,Allergic Contact Dermatitis,FST5,0.67
+-6056787988290380741,scin_images\Allergic_Contact_Dermatitis\-6056787988290380741.jpg,Allergic Contact Dermatitis,FST4,0.67
+-6082920407891630286,scin_images\Allergic_Contact_Dermatitis\-6082920407891630286.jpg,Allergic Contact Dermatitis,FST2,0.55
+-6119073655701836066,scin_images\Allergic_Contact_Dermatitis\-6119073655701836066.jpg,Allergic Contact Dermatitis,FST3,0.5
+-6124289799481016838,scin_images\Urticaria\-6124289799481016838.jpg,Urticaria,FST1,1.0
+-6127435219858267063,scin_images\Allergic_Contact_Dermatitis\-6127435219858267063.jpg,Allergic Contact Dermatitis,FST3,0.55
+-6137211126845994304,scin_images\Urticaria\-6137211126845994304.jpg,Urticaria,FST3,0.55
+-6142155352076831737,scin_images\Psoriasis\-6142155352076831737.jpg,Psoriasis,FST4,0.55
+-6190200459445824751,scin_images\Psoriasis\-6190200459445824751.jpg,Psoriasis,FST5,0.55
+-6198797786287096681,scin_images\Allergic_Contact_Dermatitis\-6198797786287096681.jpg,Allergic Contact Dermatitis,FST1,0.55
+-6257535915413713019,scin_images\Allergic_Contact_Dermatitis\-6257535915413713019.jpg,Allergic Contact Dermatitis,FST2,0.67
+-6273240864397629725,scin_images\Allergic_Contact_Dermatitis\-6273240864397629725.jpg,Allergic Contact Dermatitis,FST2,0.67
+-629575726793199555,scin_images\Allergic_Contact_Dermatitis\-629575726793199555.jpg,Allergic Contact Dermatitis,FST3,0.67
+-6373557826683572513,scin_images\Urticaria\-6373557826683572513.jpg,Urticaria,FST3,0.5
+-6387971651752188617,scin_images\Folliculitis\-6387971651752188617.jpg,Folliculitis,FST3,1.0
+-6389849460848982301,scin_images\Folliculitis\-6389849460848982301.jpg,Folliculitis,FST2,0.67
+-6400490417142716553,scin_images\Urticaria\-6400490417142716553.jpg,Urticaria,FST2,1.0
+-6410481587765281395,scin_images\Allergic_Contact_Dermatitis\-6410481587765281395.jpg,Allergic Contact Dermatitis,FST2,0.55
+-642335626870393371,scin_images\Urticaria\-642335626870393371.jpg,Urticaria,FST3,0.67
+-6426560753902598659,scin_images\Folliculitis\-6426560753902598659.jpg,Folliculitis,FST2,0.55
+-6455453998349289750,scin_images\Allergic_Contact_Dermatitis\-6455453998349289750.jpg,Allergic Contact Dermatitis,FST2,0.67
+-6526281835697499699,scin_images\Urticaria\-6526281835697499699.jpg,Urticaria,FST3,1.0
+-6531452483260873921,scin_images\Urticaria\-6531452483260873921.jpg,Urticaria,FST3,1.0
+-6559249874452629338,scin_images\Allergic_Contact_Dermatitis\-6559249874452629338.jpg,Allergic Contact Dermatitis,FST2,0.67
+-6567195502359681708,scin_images\Psoriasis\-6567195502359681708.jpg,Psoriasis,FST5,0.5
+-6636023414037584085,scin_images\Psoriasis\-6636023414037584085.jpg,Psoriasis,FST4,0.5
+-665925579901995648,scin_images\Psoriasis\-665925579901995648.jpg,Psoriasis,FST2,1.0
+-6688622400916552994,scin_images\Pityriasis_rosea\-6688622400916552994.jpg,Pityriasis rosea,FST2,0.55
+-6697488905255684793,scin_images\Psoriasis\-6697488905255684793.jpg,Psoriasis,FST2,0.5
+-6730981266210803106,scin_images\Urticaria\-6730981266210803106.jpg,Urticaria,FST4,0.67
+-6772369724422737325,scin_images\Urticaria\-6772369724422737325.jpg,Urticaria,FST1,1.0
+-6776518044035331491,scin_images\Allergic_Contact_Dermatitis\-6776518044035331491.jpg,Allergic Contact Dermatitis,FST3,1.0
+-6781948527342850071,scin_images\Allergic_Contact_Dermatitis\-6781948527342850071.jpg,Allergic Contact Dermatitis,FST3,1.0
+-6840856078700627706,scin_images\Psoriasis\-6840856078700627706.jpg,Psoriasis,FST5,0.5
+-6862878180639829879,scin_images\Pityriasis_rosea\-6862878180639829879.jpg,Pityriasis rosea,FST1,0.55
+-6903160896710638127,scin_images\Urticaria\-6903160896710638127.jpg,Urticaria,FST4,1.0
+-6922602187232971164,scin_images\Allergic_Contact_Dermatitis\-6922602187232971164.jpg,Allergic Contact Dermatitis,FST3,0.55
+-6925740096732923435,scin_images\Urticaria\-6925740096732923435.jpg,Urticaria,FST4,0.55
+-6942748361873582458,scin_images\Urticaria\-6942748361873582458.jpg,Urticaria,FST2,1.0
+-6957259172476906779,scin_images\Urticaria\-6957259172476906779.jpg,Urticaria,FST3,0.5
+-7014916626922853190,scin_images\Psoriasis\-7014916626922853190.jpg,Psoriasis,FST2,1.0
+-7125505155253781707,scin_images\Allergic_Contact_Dermatitis\-7125505155253781707.jpg,Allergic Contact Dermatitis,FST3,1.0
+-7127148813102728120,scin_images\Folliculitis\-7127148813102728120.jpg,Folliculitis,FST2,1.0
+-7129421309469296721,scin_images\Folliculitis\-7129421309469296721.jpg,Folliculitis,FST2,0.55
+-7130314863872132543,scin_images\Folliculitis\-7130314863872132543.jpg,Folliculitis,FST1,0.67
+-7140426751919971254,scin_images\Folliculitis\-7140426751919971254.jpg,Folliculitis,FST4,1.0
+-7180509182743730295,scin_images\Allergic_Contact_Dermatitis\-7180509182743730295.jpg,Allergic Contact Dermatitis,FST1,0.57
+-7205392373917251403,scin_images\Allergic_Contact_Dermatitis\-7205392373917251403.jpg,Allergic Contact Dermatitis,FST3,0.55
+-7206039626315740792,scin_images\Allergic_Contact_Dermatitis\-7206039626315740792.jpg,Allergic Contact Dermatitis,FST3,0.5
+-7219610623311492560,scin_images\Urticaria\-7219610623311492560.jpg,Urticaria,FST4,0.55
+-7288421822363632426,scin_images\Urticaria\-7288421822363632426.jpg,Urticaria,FST3,1.0
+-7319242888548872358,scin_images\Urticaria\-7319242888548872358.jpg,Urticaria,FST3,0.55
+-7350637768936675559,scin_images\Urticaria\-7350637768936675559.jpg,Urticaria,FST2,1.0
+-7432151961683759568,scin_images\Folliculitis\-7432151961683759568.jpg,Folliculitis,FST3,1.0
+-7437139104859070712,scin_images\Urticaria\-7437139104859070712.jpg,Urticaria,FST2,1.0
+-7467584756618193499,scin_images\Urticaria\-7467584756618193499.jpg,Urticaria,FST2,1.0
+-7480157272533549591,scin_images\Psoriasis\-7480157272533549591.jpg,Psoriasis,FST2,0.55
+-7483012146271487970,scin_images\Allergic_Contact_Dermatitis\-7483012146271487970.jpg,Allergic Contact Dermatitis,FST1,0.67
+-7486320868242612380,scin_images\Pityriasis_rosea\-7486320868242612380.jpg,Pityriasis rosea,FST4,0.55
+-7526888085066357479,scin_images\Folliculitis\-7526888085066357479.jpg,Folliculitis,FST3,1.0
+-7530226152929619791,scin_images\Allergic_Contact_Dermatitis\-7530226152929619791.jpg,Allergic Contact Dermatitis,FST3,0.67
+-756566842397164193,scin_images\Urticaria\-756566842397164193.jpg,Urticaria,FST5,0.86
+-76040793421888546,scin_images\Allergic_Contact_Dermatitis\-76040793421888546.jpg,Allergic Contact Dermatitis,FST3,1.0
+-7620086397502131808,scin_images\Urticaria\-7620086397502131808.jpg,Urticaria,FST2,1.0
+-7674316249478774899,scin_images\Urticaria\-7674316249478774899.jpg,Urticaria,FST1,0.55
+-7737567151272326815,scin_images\Urticaria\-7737567151272326815.jpg,Urticaria,FST3,0.55
+-7756770492493474322,scin_images\Allergic_Contact_Dermatitis\-7756770492493474322.jpg,Allergic Contact Dermatitis,FST2,0.55
+-7820093713010813140,scin_images\Urticaria\-7820093713010813140.jpg,Urticaria,FST3,1.0
+-7845597106701115003,scin_images\Allergic_Contact_Dermatitis\-7845597106701115003.jpg,Allergic Contact Dermatitis,FST2,0.55
+-7871816448124899430,scin_images\Allergic_Contact_Dermatitis\-7871816448124899430.jpg,Allergic Contact Dermatitis,FST2,0.5
+-7901710788064822966,scin_images\Urticaria\-7901710788064822966.jpg,Urticaria,FST3,1.0
+-7916510062591897740,scin_images\Urticaria\-7916510062591897740.jpg,Urticaria,FST3,1.0
+-7917987345757592250,scin_images\Allergic_Contact_Dermatitis\-7917987345757592250.jpg,Allergic Contact Dermatitis,FST1,0.55
+-7923370243531317753,scin_images\Allergic_Contact_Dermatitis\-7923370243531317753.jpg,Allergic Contact Dermatitis,FST2,0.55
+-7924409046716568581,scin_images\Allergic_Contact_Dermatitis\-7924409046716568581.jpg,Allergic Contact Dermatitis,FST3,0.67
+-7934007217638224487,scin_images\Psoriasis\-7934007217638224487.jpg,Psoriasis,FST1,0.5
+-7986800110786369520,scin_images\Urticaria\-7986800110786369520.jpg,Urticaria,FST3,1.0
+-8020632095997463578,scin_images\Allergic_Contact_Dermatitis\-8020632095997463578.jpg,Allergic Contact Dermatitis,FST3,0.55
+-8031615515835519136,scin_images\Urticaria\-8031615515835519136.jpg,Urticaria,FST1,0.6
+-8077935876609010934,scin_images\Folliculitis\-8077935876609010934.jpg,Folliculitis,FST2,0.55
+-809338751368705429,scin_images\Folliculitis\-809338751368705429.jpg,Folliculitis,FST3,1.0
+-814440459687669003,scin_images\Allergic_Contact_Dermatitis\-814440459687669003.jpg,Allergic Contact Dermatitis,FST1,0.55
+-8194628008104852814,scin_images\Allergic_Contact_Dermatitis\-8194628008104852814.jpg,Allergic Contact Dermatitis,FST3,0.55
+-821110872479093372,scin_images\Urticaria\-821110872479093372.jpg,Urticaria,FST2,0.5
+-8239179538315697833,scin_images\Pityriasis_rosea\-8239179538315697833.jpg,Pityriasis rosea,FST1,0.55
+-8257739059543715530,scin_images\Psoriasis\-8257739059543715530.jpg,Psoriasis,FST4,0.61
+-8269030899358756664,scin_images\Allergic_Contact_Dermatitis\-8269030899358756664.jpg,Allergic Contact Dermatitis,FST2,0.55
+-8276283188378106232,scin_images\Allergic_Contact_Dermatitis\-8276283188378106232.jpg,Allergic Contact Dermatitis,FST1,0.67
+-8315035996808813985,scin_images\Allergic_Contact_Dermatitis\-8315035996808813985.jpg,Allergic Contact Dermatitis,FST3,0.67
+-8315449379611711348,scin_images\Allergic_Contact_Dermatitis\-8315449379611711348.jpg,Allergic Contact Dermatitis,FST3,0.55
+-8352699628138095738,scin_images\Urticaria\-8352699628138095738.jpg,Urticaria,FST3,1.0
+-8360085615277782265,scin_images\Psoriasis\-8360085615277782265.jpg,Psoriasis,FST2,1.0
+-8365407831387854327,scin_images\Allergic_Contact_Dermatitis\-8365407831387854327.jpg,Allergic Contact Dermatitis,FST4,1.0
+-8365497190205778707,scin_images\Urticaria\-8365497190205778707.jpg,Urticaria,FST3,0.78
+-8385554111491399495,scin_images\Pityriasis_rosea\-8385554111491399495.jpg,Pityriasis rosea,FST2,0.55
+-8425235422393845300,scin_images\Urticaria\-8425235422393845300.jpg,Urticaria,FST2,1.0
+-8463684650171812258,scin_images\Urticaria\-8463684650171812258.jpg,Urticaria,FST4,0.55
+-8542064986886426986,scin_images\Urticaria\-8542064986886426986.jpg,Urticaria,FST2,0.67
+-8562195413115849038,scin_images\Pityriasis_rosea\-8562195413115849038.jpg,Pityriasis rosea,FST4,0.67
+-8608474514653714844,scin_images\Allergic_Contact_Dermatitis\-8608474514653714844.jpg,Allergic Contact Dermatitis,FST2,0.67
+-8684573061351687299,scin_images\Allergic_Contact_Dermatitis\-8684573061351687299.jpg,Allergic Contact Dermatitis,FST2,0.55
+-8689166439132544050,scin_images\Allergic_Contact_Dermatitis\-8689166439132544050.jpg,Allergic Contact Dermatitis,FST2,0.55
+-8733132539249310652,scin_images\Urticaria\-8733132539249310652.jpg,Urticaria,FST2,0.5
+-8754678083190860015,scin_images\Urticaria\-8754678083190860015.jpg,Urticaria,FST5,1.0
+-8774665929092136158,scin_images\Urticaria\-8774665929092136158.jpg,Urticaria,FST2,0.67
+-8783738659160519249,scin_images\Allergic_Contact_Dermatitis\-8783738659160519249.jpg,Allergic Contact Dermatitis,FST3,0.67
+-880000110212563398,scin_images\Urticaria\-880000110212563398.jpg,Urticaria,FST3,0.55
+-8859705766164733610,scin_images\Urticaria\-8859705766164733610.jpg,Urticaria,FST5,1.0
+-8967762494989283219,scin_images\Psoriasis\-8967762494989283219.jpg,Psoriasis,FST3,0.55
+-9042316179618444656,scin_images\Urticaria\-9042316179618444656.jpg,Urticaria,FST2,0.55
+-9081999645065295765,scin_images\Psoriasis\-9081999645065295765.jpg,Psoriasis,FST3,0.67
+-9110612497360538721,scin_images\Allergic_Contact_Dermatitis\-9110612497360538721.jpg,Allergic Contact Dermatitis,FST2,0.67
+-9191737838881778403,scin_images\Psoriasis\-9191737838881778403.jpg,Psoriasis,FST3,0.5
+-925898841639418610,scin_images\Urticaria\-925898841639418610.jpg,Urticaria,FST3,1.0
+-938104201292224991,scin_images\Psoriasis\-938104201292224991.jpg,Psoriasis,FST3,0.5
+-952723022706816568,scin_images\Psoriasis\-952723022706816568.jpg,Psoriasis,FST2,0.55
+-962251279953702051,scin_images\Folliculitis\-962251279953702051.jpg,Folliculitis,FST4,1.0
+-988553504339246297,scin_images\Folliculitis\-988553504339246297.jpg,Folliculitis,FST2,0.5
+1030761287403909506,scin_images\Urticaria\1030761287403909506.jpg,Urticaria,FST3,0.55
+1048536121876638454,scin_images\Allergic_Contact_Dermatitis\1048536121876638454.jpg,Allergic Contact Dermatitis,FST1,0.67
+1129555082201687214,scin_images\Folliculitis\1129555082201687214.jpg,Folliculitis,FST1,0.55
+1132534065916942783,scin_images\Folliculitis\1132534065916942783.jpg,Folliculitis,FST2,0.55
+1139038550659600500,scin_images\Folliculitis\1139038550659600500.jpg,Folliculitis,FST4,0.67
+1146535083037482712,scin_images\Folliculitis\1146535083037482712.jpg,Folliculitis,FST2,0.67
+1198052867941196873,scin_images\Allergic_Contact_Dermatitis\1198052867941196873.jpg,Allergic Contact Dermatitis,FST3,0.67
+1217802956545325355,scin_images\Folliculitis\1217802956545325355.jpg,Folliculitis,FST3,1.0
+1227727128416036901,scin_images\Urticaria\1227727128416036901.jpg,Urticaria,FST5,0.67
+1238265450986490488,scin_images\Pityriasis_rosea\1238265450986490488.jpg,Pityriasis rosea,FST4,1.0
+1245550758851447503,scin_images\Urticaria\1245550758851447503.jpg,Urticaria,FST1,0.55
+1310178961620475677,scin_images\Allergic_Contact_Dermatitis\1310178961620475677.jpg,Allergic Contact Dermatitis,FST2,0.5
+1341491376911672914,scin_images\Allergic_Contact_Dermatitis\1341491376911672914.jpg,Allergic Contact Dermatitis,FST4,1.0
+1441821773832610687,scin_images\Allergic_Contact_Dermatitis\1441821773832610687.jpg,Allergic Contact Dermatitis,FST2,0.55
+1488233836128692676,scin_images\Urticaria\1488233836128692676.jpg,Urticaria,FST1,0.67
+1530468058758838065,scin_images\Pityriasis_rosea\1530468058758838065.jpg,Pityriasis rosea,FST5,1.0
+1564407101673129162,scin_images\Urticaria\1564407101673129162.jpg,Urticaria,FST4,0.69
+159823969875349519,scin_images\Psoriasis\159823969875349519.jpg,Psoriasis,FST2,1.0
+1610643527361135382,scin_images\Urticaria\1610643527361135382.jpg,Urticaria,FST3,1.0
+1661728693931084309,scin_images\Folliculitis\1661728693931084309.jpg,Folliculitis,FST3,0.5
+1685418811189718839,scin_images\Allergic_Contact_Dermatitis\1685418811189718839.jpg,Allergic Contact Dermatitis,FST5,0.67
+1713680792880426853,scin_images\Psoriasis\1713680792880426853.jpg,Psoriasis,FST4,0.75
+1723772007141599544,scin_images\Folliculitis\1723772007141599544.jpg,Folliculitis,FST4,0.5
+1749920588224459605,scin_images\Folliculitis\1749920588224459605.jpg,Folliculitis,FST3,0.67
+1754947382186897051,scin_images\Allergic_Contact_Dermatitis\1754947382186897051.jpg,Allergic Contact Dermatitis,FST3,1.0
+1778674063246442248,scin_images\Folliculitis\1778674063246442248.jpg,Folliculitis,FST3,0.5
+1782066446270109098,scin_images\Psoriasis\1782066446270109098.jpg,Psoriasis,FST3,0.55
+1839729635120428582,scin_images\Urticaria\1839729635120428582.jpg,Urticaria,FST4,1.0
+1974095114082906999,scin_images\Urticaria\1974095114082906999.jpg,Urticaria,FST4,1.0
+1984523699625180217,scin_images\Psoriasis\1984523699625180217.jpg,Psoriasis,FST1,0.51
+2018015928333128817,scin_images\Allergic_Contact_Dermatitis\2018015928333128817.jpg,Allergic Contact Dermatitis,FST4,0.67
+2044165162007909273,scin_images\Allergic_Contact_Dermatitis\2044165162007909273.jpg,Allergic Contact Dermatitis,FST3,0.67
+2068196966908686742,scin_images\Folliculitis\2068196966908686742.jpg,Folliculitis,FST2,0.5
+2070462134100885879,scin_images\Allergic_Contact_Dermatitis\2070462134100885879.jpg,Allergic Contact Dermatitis,FST3,0.55
+2084168231290015263,scin_images\Folliculitis\2084168231290015263.jpg,Folliculitis,FST2,0.6
+2216178882041769983,scin_images\Allergic_Contact_Dermatitis\2216178882041769983.jpg,Allergic Contact Dermatitis,FST3,0.55
+2246676951969602018,scin_images\Pityriasis_rosea\2246676951969602018.jpg,Pityriasis rosea,FST3,0.6
+226406777299452208,scin_images\Pityriasis_rosea\226406777299452208.jpg,Pityriasis rosea,FST2,0.55
+2321167317546489395,scin_images\Folliculitis\2321167317546489395.jpg,Folliculitis,FST2,0.67
+2346463657328001892,scin_images\Folliculitis\2346463657328001892.jpg,Folliculitis,FST3,1.0
+2370389030234448496,scin_images\Folliculitis\2370389030234448496.jpg,Folliculitis,FST4,1.0
+2375536941875381470,scin_images\Urticaria\2375536941875381470.jpg,Urticaria,FST2,0.67
+2383547606705121100,scin_images\Folliculitis\2383547606705121100.jpg,Folliculitis,FST2,0.7
+2389185407987087869,scin_images\Allergic_Contact_Dermatitis\2389185407987087869.jpg,Allergic Contact Dermatitis,FST3,1.0
+2458798159426055234,scin_images\Psoriasis\2458798159426055234.jpg,Psoriasis,FST1,0.52
+2541250792157192084,scin_images\Urticaria\2541250792157192084.jpg,Urticaria,FST2,0.67
+2544728617164619888,scin_images\Folliculitis\2544728617164619888.jpg,Folliculitis,FST2,0.78
+255207051194135479,scin_images\Allergic_Contact_Dermatitis\255207051194135479.jpg,Allergic Contact Dermatitis,FST2,1.0
+2555493844930773537,scin_images\Folliculitis\2555493844930773537.jpg,Folliculitis,FST4,1.0
+2562205029494622807,scin_images\Allergic_Contact_Dermatitis\2562205029494622807.jpg,Allergic Contact Dermatitis,FST4,0.67
+2587272973956808849,scin_images\Urticaria\2587272973956808849.jpg,Urticaria,FST4,0.5
+2589196630648590712,scin_images\Allergic_Contact_Dermatitis\2589196630648590712.jpg,Allergic Contact Dermatitis,FST2,0.53
+259823481436186851,scin_images\Allergic_Contact_Dermatitis\259823481436186851.jpg,Allergic Contact Dermatitis,FST1,0.55
+2600794538114860588,scin_images\Allergic_Contact_Dermatitis\2600794538114860588.jpg,Allergic Contact Dermatitis,FST5,1.0
+2620539304203771862,scin_images\Urticaria\2620539304203771862.jpg,Urticaria,FST6,1.0
+264777229187246806,scin_images\Allergic_Contact_Dermatitis\264777229187246806.jpg,Allergic Contact Dermatitis,FST2,0.5
+2667111593988346734,scin_images\Psoriasis\2667111593988346734.jpg,Psoriasis,FST3,0.55
+2698648866798676998,scin_images\Psoriasis\2698648866798676998.jpg,Psoriasis,FST3,0.55
+2716171289212218373,scin_images\Urticaria\2716171289212218373.jpg,Urticaria,FST5,0.67
+2745593098746371055,scin_images\Allergic_Contact_Dermatitis\2745593098746371055.jpg,Allergic Contact Dermatitis,FST3,0.55
+2846873546429109410,scin_images\Urticaria\2846873546429109410.jpg,Urticaria,FST1,0.67
+2867448971802595955,scin_images\Urticaria\2867448971802595955.jpg,Urticaria,FST3,0.67
+2880881602259274107,scin_images\Urticaria\2880881602259274107.jpg,Urticaria,FST3,0.67
+2911542453433068160,scin_images\Psoriasis\2911542453433068160.jpg,Psoriasis,FST3,1.0
+2976050634898768726,scin_images\Psoriasis\2976050634898768726.jpg,Psoriasis,FST2,0.55
+2999814188741662326,scin_images\Psoriasis\2999814188741662326.jpg,Psoriasis,FST3,1.0
+3001411411444146079,scin_images\Urticaria\3001411411444146079.jpg,Urticaria,FST4,1.0
+3151112408724701096,scin_images\Urticaria\3151112408724701096.jpg,Urticaria,FST5,0.86
+3199519649405390852,scin_images\Allergic_Contact_Dermatitis\3199519649405390852.jpg,Allergic Contact Dermatitis,FST3,1.0
+3224954486122489674,scin_images\Pityriasis_rosea\3224954486122489674.jpg,Pityriasis rosea,FST2,0.69
+3231607339220548802,scin_images\Allergic_Contact_Dermatitis\3231607339220548802.jpg,Allergic Contact Dermatitis,FST3,1.0
+3252058551465992298,scin_images\Allergic_Contact_Dermatitis\3252058551465992298.jpg,Allergic Contact Dermatitis,FST1,1.0
+3301384018375137286,scin_images\Psoriasis\3301384018375137286.jpg,Psoriasis,FST3,1.0
+331186914439624061,scin_images\Allergic_Contact_Dermatitis\331186914439624061.jpg,Allergic Contact Dermatitis,FST3,0.53
+3357713686961187228,scin_images\Allergic_Contact_Dermatitis\3357713686961187228.jpg,Allergic Contact Dermatitis,FST2,0.52
+344220635633407294,scin_images\Folliculitis\344220635633407294.jpg,Folliculitis,FST3,0.5
+3497614718050260012,scin_images\Allergic_Contact_Dermatitis\3497614718050260012.jpg,Allergic Contact Dermatitis,FST4,0.55
+3558219423290928384,scin_images\Pityriasis_rosea\3558219423290928384.jpg,Pityriasis rosea,FST3,0.55
+3590305844647871469,scin_images\Urticaria\3590305844647871469.jpg,Urticaria,FST3,1.0
+3596099349781140328,scin_images\Psoriasis\3596099349781140328.jpg,Psoriasis,FST3,1.0
+3607019658166796007,scin_images\Allergic_Contact_Dermatitis\3607019658166796007.jpg,Allergic Contact Dermatitis,FST3,1.0
+3609551065816654401,scin_images\Pityriasis_rosea\3609551065816654401.jpg,Pityriasis rosea,FST1,0.55
+3623323873565698897,scin_images\Urticaria\3623323873565698897.jpg,Urticaria,FST1,0.5
+3641213346667363410,scin_images\Allergic_Contact_Dermatitis\3641213346667363410.jpg,Allergic Contact Dermatitis,FST2,0.6
+3650551953111278702,scin_images\Folliculitis\3650551953111278702.jpg,Folliculitis,FST2,0.55
+3689862615752795245,scin_images\Folliculitis\3689862615752795245.jpg,Folliculitis,FST4,1.0
+3703025959306724787,scin_images\Folliculitis\3703025959306724787.jpg,Folliculitis,FST3,1.0
+37685811519680675,scin_images\Folliculitis\37685811519680675.jpg,Folliculitis,FST4,1.0
+3905100936130110268,scin_images\Folliculitis\3905100936130110268.jpg,Folliculitis,FST3,1.0
+390750603571715651,scin_images\Folliculitis\390750603571715651.jpg,Folliculitis,FST4,0.55
+3907804873656496630,scin_images\Folliculitis\3907804873656496630.jpg,Folliculitis,FST4,1.0
+3910036176802997486,scin_images\Folliculitis\3910036176802997486.jpg,Folliculitis,FST1,0.67
+3926727397210732880,scin_images\Psoriasis\3926727397210732880.jpg,Psoriasis,FST3,0.55
+4004541750295193825,scin_images\Allergic_Contact_Dermatitis\4004541750295193825.jpg,Allergic Contact Dermatitis,FST3,1.0
+4012985561197329565,scin_images\Urticaria\4012985561197329565.jpg,Urticaria,FST3,1.0
+4038745673767474517,scin_images\Allergic_Contact_Dermatitis\4038745673767474517.jpg,Allergic Contact Dermatitis,FST2,0.52
+4039144254966056317,scin_images\Allergic_Contact_Dermatitis\4039144254966056317.jpg,Allergic Contact Dermatitis,FST4,1.0
+4051122012442956545,scin_images\Allergic_Contact_Dermatitis\4051122012442956545.jpg,Allergic Contact Dermatitis,FST4,0.67
+4118932128019747471,scin_images\Urticaria\4118932128019747471.jpg,Urticaria,FST2,1.0
+4122224617524604252,scin_images\Folliculitis\4122224617524604252.jpg,Folliculitis,FST4,0.5
+4140410826185492876,scin_images\Folliculitis\4140410826185492876.jpg,Folliculitis,FST5,1.0
+4165954497042374324,scin_images\Urticaria\4165954497042374324.jpg,Urticaria,FST3,0.55
+4170369505238565188,scin_images\Urticaria\4170369505238565188.jpg,Urticaria,FST3,0.5
+4175580618962077841,scin_images\Allergic_Contact_Dermatitis\4175580618962077841.jpg,Allergic Contact Dermatitis,FST4,0.55
+4248417801020332046,scin_images\Allergic_Contact_Dermatitis\4248417801020332046.jpg,Allergic Contact Dermatitis,FST2,0.55
+4382102740591960808,scin_images\Folliculitis\4382102740591960808.jpg,Folliculitis,FST3,0.5
+4391464833076536522,scin_images\Allergic_Contact_Dermatitis\4391464833076536522.jpg,Allergic Contact Dermatitis,FST2,0.67
+439315396122354873,scin_images\Allergic_Contact_Dermatitis\439315396122354873.jpg,Allergic Contact Dermatitis,FST3,0.67
+4412120753157054552,scin_images\Allergic_Contact_Dermatitis\4412120753157054552.jpg,Allergic Contact Dermatitis,FST3,1.0
+444763995685007646,scin_images\Allergic_Contact_Dermatitis\444763995685007646.jpg,Allergic Contact Dermatitis,FST2,0.5
+449092057976075201,scin_images\Allergic_Contact_Dermatitis\449092057976075201.jpg,Allergic Contact Dermatitis,FST4,0.67
+4534906370701159713,scin_images\Allergic_Contact_Dermatitis\4534906370701159713.jpg,Allergic Contact Dermatitis,FST2,0.67
+4554657738494117603,scin_images\Allergic_Contact_Dermatitis\4554657738494117603.jpg,Allergic Contact Dermatitis,FST4,0.67
+4568350329811966647,scin_images\Folliculitis\4568350329811966647.jpg,Folliculitis,FST4,0.67
+4568546558823066996,scin_images\Folliculitis\4568546558823066996.jpg,Folliculitis,FST3,0.5
+4598355047113323649,scin_images\Pityriasis_rosea\4598355047113323649.jpg,Pityriasis rosea,FST2,0.55
+4612431587689030172,scin_images\Urticaria\4612431587689030172.jpg,Urticaria,FST3,1.0
+4651590682609025062,scin_images\Urticaria\4651590682609025062.jpg,Urticaria,FST2,0.67
+4686243363648561486,scin_images\Allergic_Contact_Dermatitis\4686243363648561486.jpg,Allergic Contact Dermatitis,FST2,0.6
+4716235809681478742,scin_images\Allergic_Contact_Dermatitis\4716235809681478742.jpg,Allergic Contact Dermatitis,FST2,1.0
+4794328114598571570,scin_images\Urticaria\4794328114598571570.jpg,Urticaria,FST3,1.0
+4798324026738244907,scin_images\Allergic_Contact_Dermatitis\4798324026738244907.jpg,Allergic Contact Dermatitis,FST5,0.67
+4806337231044817573,scin_images\Allergic_Contact_Dermatitis\4806337231044817573.jpg,Allergic Contact Dermatitis,FST1,0.55
+4981598415135593459,scin_images\Pityriasis_rosea\4981598415135593459.jpg,Pityriasis rosea,FST5,0.55
+4981924219389224217,scin_images\Urticaria\4981924219389224217.jpg,Urticaria,FST1,1.0
+4991921582782573817,scin_images\Urticaria\4991921582782573817.jpg,Urticaria,FST2,0.86
+5066409661869400714,scin_images\Urticaria\5066409661869400714.jpg,Urticaria,FST3,1.0
+5077948372406945999,scin_images\Psoriasis\5077948372406945999.jpg,Psoriasis,FST3,0.55
+507936192112363600,scin_images\Folliculitis\507936192112363600.jpg,Folliculitis,FST3,1.0
+5080913691893238848,scin_images\Allergic_Contact_Dermatitis\5080913691893238848.jpg,Allergic Contact Dermatitis,FST3,1.0
+5103634422680487672,scin_images\Pityriasis_rosea\5103634422680487672.jpg,Pityriasis rosea,FST5,0.5
+5149201952746713995,scin_images\Pityriasis_rosea\5149201952746713995.jpg,Pityriasis rosea,FST4,0.55
+5164309137096097627,scin_images\Pityriasis_rosea\5164309137096097627.jpg,Pityriasis rosea,FST1,0.55
+5176607633929812465,scin_images\Urticaria\5176607633929812465.jpg,Urticaria,FST1,0.5
+5189441889815675325,scin_images\Urticaria\5189441889815675325.jpg,Urticaria,FST4,0.69
+5215259434558337668,scin_images\Allergic_Contact_Dermatitis\5215259434558337668.jpg,Allergic Contact Dermatitis,FST2,0.55
+5218632832342500942,scin_images\Urticaria\5218632832342500942.jpg,Urticaria,FST2,1.0
+5304169411078336610,scin_images\Psoriasis\5304169411078336610.jpg,Psoriasis,FST4,0.55
+5333597754332194335,scin_images\Allergic_Contact_Dermatitis\5333597754332194335.jpg,Allergic Contact Dermatitis,FST2,0.5
+5345993529885915940,scin_images\Urticaria\5345993529885915940.jpg,Urticaria,FST1,0.55
+5351869948896770913,scin_images\Allergic_Contact_Dermatitis\5351869948896770913.jpg,Allergic Contact Dermatitis,FST1,0.55
+5354931340488676696,scin_images\Urticaria\5354931340488676696.jpg,Urticaria,FST4,0.55
+5380577617354461227,scin_images\Folliculitis\5380577617354461227.jpg,Folliculitis,FST2,0.67
+5384538852737447685,scin_images\Allergic_Contact_Dermatitis\5384538852737447685.jpg,Allergic Contact Dermatitis,FST3,0.55
+5387035143799276836,scin_images\Allergic_Contact_Dermatitis\5387035143799276836.jpg,Allergic Contact Dermatitis,FST2,0.5
+5420139034833530457,scin_images\Allergic_Contact_Dermatitis\5420139034833530457.jpg,Allergic Contact Dermatitis,FST4,0.5
+5454196086035642390,scin_images\Allergic_Contact_Dermatitis\5454196086035642390.jpg,Allergic Contact Dermatitis,FST4,0.67
+5483324975095927683,scin_images\Folliculitis\5483324975095927683.jpg,Folliculitis,FST3,1.0
+5484285944590914288,scin_images\Allergic_Contact_Dermatitis\5484285944590914288.jpg,Allergic Contact Dermatitis,FST4,0.5
+5542388212308879443,scin_images\Allergic_Contact_Dermatitis\5542388212308879443.jpg,Allergic Contact Dermatitis,FST3,0.5
+5567081113382937200,scin_images\Folliculitis\5567081113382937200.jpg,Folliculitis,FST1,0.67
+5616547460191346376,scin_images\Psoriasis\5616547460191346376.jpg,Psoriasis,FST2,0.67
+5707702831794028166,scin_images\Allergic_Contact_Dermatitis\5707702831794028166.jpg,Allergic Contact Dermatitis,FST3,0.67
+5728037008848615215,scin_images\Allergic_Contact_Dermatitis\5728037008848615215.jpg,Allergic Contact Dermatitis,FST3,0.55
+573388956415217169,scin_images\Psoriasis\573388956415217169.jpg,Psoriasis,FST5,1.0
+5735444028555177462,scin_images\Allergic_Contact_Dermatitis\5735444028555177462.jpg,Allergic Contact Dermatitis,FST3,0.67
+5752777419426160078,scin_images\Psoriasis\5752777419426160078.jpg,Psoriasis,FST3,1.0
+5759072824389330562,scin_images\Psoriasis\5759072824389330562.jpg,Psoriasis,FST1,0.55
+5771554111956214513,scin_images\Allergic_Contact_Dermatitis\5771554111956214513.jpg,Allergic Contact Dermatitis,FST3,0.67
+5785188303126045505,scin_images\Allergic_Contact_Dermatitis\5785188303126045505.jpg,Allergic Contact Dermatitis,FST2,0.67
+5820803283917487342,scin_images\Allergic_Contact_Dermatitis\5820803283917487342.jpg,Allergic Contact Dermatitis,FST1,0.75
+5835162322438525871,scin_images\Pityriasis_rosea\5835162322438525871.jpg,Pityriasis rosea,FST2,0.55
+584355901132193714,scin_images\Urticaria\584355901132193714.jpg,Urticaria,FST3,0.5
+5858206430170814591,scin_images\Allergic_Contact_Dermatitis\5858206430170814591.jpg,Allergic Contact Dermatitis,FST1,0.67
+588393340755112696,scin_images\Urticaria\588393340755112696.jpg,Urticaria,FST3,0.67
+5889346702438178384,scin_images\Folliculitis\5889346702438178384.jpg,Folliculitis,FST3,0.55
+5909966583908308949,scin_images\Folliculitis\5909966583908308949.jpg,Folliculitis,FST3,1.0
+5936306006842485858,scin_images\Allergic_Contact_Dermatitis\5936306006842485858.jpg,Allergic Contact Dermatitis,FST2,0.55
+597372832999055528,scin_images\Folliculitis\597372832999055528.jpg,Folliculitis,FST3,1.0
+5994980676917963050,scin_images\Folliculitis\5994980676917963050.jpg,Folliculitis,FST1,0.55
+6156934481809923013,scin_images\Urticaria\6156934481809923013.jpg,Urticaria,FST3,0.67
+6167025301817280836,scin_images\Allergic_Contact_Dermatitis\6167025301817280836.jpg,Allergic Contact Dermatitis,FST5,0.55
+6273424339491271562,scin_images\Urticaria\6273424339491271562.jpg,Urticaria,FST5,1.0
+6298538191125085562,scin_images\Urticaria\6298538191125085562.jpg,Urticaria,FST5,0.67
+631699876057844098,scin_images\Urticaria\631699876057844098.jpg,Urticaria,FST4,1.0
+6317542003263234425,scin_images\Allergic_Contact_Dermatitis\6317542003263234425.jpg,Allergic Contact Dermatitis,FST1,0.55
+6325516616043844557,scin_images\Folliculitis\6325516616043844557.jpg,Folliculitis,FST5,0.55
+6331537126892600822,scin_images\Folliculitis\6331537126892600822.jpg,Folliculitis,FST2,0.55
+6343427293036790927,scin_images\Urticaria\6343427293036790927.jpg,Urticaria,FST3,0.67
+64157285952102857,scin_images\Allergic_Contact_Dermatitis\64157285952102857.jpg,Allergic Contact Dermatitis,FST3,0.67
+6435209656777242644,scin_images\Folliculitis\6435209656777242644.jpg,Folliculitis,FST3,1.0
+6451418131792518135,scin_images\Urticaria\6451418131792518135.jpg,Urticaria,FST2,0.55
+646799631681990962,scin_images\Urticaria\646799631681990962.jpg,Urticaria,FST2,1.0
+6481223007263450857,scin_images\Urticaria\6481223007263450857.jpg,Urticaria,FST3,0.55
+6493256759329924144,scin_images\Urticaria\6493256759329924144.jpg,Urticaria,FST4,1.0
+6527306476712657067,scin_images\Allergic_Contact_Dermatitis\6527306476712657067.jpg,Allergic Contact Dermatitis,FST2,0.55
+6539080302481758483,scin_images\Pityriasis_rosea\6539080302481758483.jpg,Pityriasis rosea,FST2,0.67
+6555279555410165741,scin_images\Urticaria\6555279555410165741.jpg,Urticaria,FST3,0.67
+6564125194979270985,scin_images\Folliculitis\6564125194979270985.jpg,Folliculitis,FST4,0.72
+6592267744694757863,scin_images\Psoriasis\6592267744694757863.jpg,Psoriasis,FST3,0.67
+6620185406881342210,scin_images\Urticaria\6620185406881342210.jpg,Urticaria,FST1,0.5
+6628525833933575267,scin_images\Folliculitis\6628525833933575267.jpg,Folliculitis,FST4,0.67
+6633711489961225934,scin_images\Allergic_Contact_Dermatitis\6633711489961225934.jpg,Allergic Contact Dermatitis,FST1,0.55
+6691291750986670327,scin_images\Allergic_Contact_Dermatitis\6691291750986670327.jpg,Allergic Contact Dermatitis,FST2,1.0
+6712413870544266528,scin_images\Folliculitis\6712413870544266528.jpg,Folliculitis,FST2,0.67
+6734639099366451232,scin_images\Allergic_Contact_Dermatitis\6734639099366451232.jpg,Allergic Contact Dermatitis,FST3,0.55
+6771200592302422228,scin_images\Allergic_Contact_Dermatitis\6771200592302422228.jpg,Allergic Contact Dermatitis,FST2,0.64
+6776202438792784405,scin_images\Urticaria\6776202438792784405.jpg,Urticaria,FST1,0.55
+6816620786682316431,scin_images\Urticaria\6816620786682316431.jpg,Urticaria,FST2,1.0
+6843477794768982741,scin_images\Allergic_Contact_Dermatitis\6843477794768982741.jpg,Allergic Contact Dermatitis,FST2,0.67
+6890284886068672473,scin_images\Pityriasis_rosea\6890284886068672473.jpg,Pityriasis rosea,FST2,0.5
+6893125526720205465,scin_images\Folliculitis\6893125526720205465.jpg,Folliculitis,FST3,0.67
+6920768133327802456,scin_images\Psoriasis\6920768133327802456.jpg,Psoriasis,FST2,0.55
+6965753912815389556,scin_images\Urticaria\6965753912815389556.jpg,Urticaria,FST3,0.67
+6978248153770900528,scin_images\Allergic_Contact_Dermatitis\6978248153770900528.jpg,Allergic Contact Dermatitis,FST2,0.55
+7014664504365367579,scin_images\Allergic_Contact_Dermatitis\7014664504365367579.jpg,Allergic Contact Dermatitis,FST4,0.55
+7074318464321054653,scin_images\Allergic_Contact_Dermatitis\7074318464321054653.jpg,Allergic Contact Dermatitis,FST2,0.67
+7089137012855627786,scin_images\Pityriasis_rosea\7089137012855627786.jpg,Pityriasis rosea,FST2,0.55
+7144842245725764407,scin_images\Allergic_Contact_Dermatitis\7144842245725764407.jpg,Allergic Contact Dermatitis,FST2,0.55
+7151606719275056352,scin_images\Allergic_Contact_Dermatitis\7151606719275056352.jpg,Allergic Contact Dermatitis,FST3,0.67
+717659986857882997,scin_images\Urticaria\717659986857882997.jpg,Urticaria,FST4,1.0
+7270064598218888944,scin_images\Allergic_Contact_Dermatitis\7270064598218888944.jpg,Allergic Contact Dermatitis,FST4,0.67
+728144289746942042,scin_images\Urticaria\728144289746942042.jpg,Urticaria,FST2,1.0
+7327821802957291496,scin_images\Allergic_Contact_Dermatitis\7327821802957291496.jpg,Allergic Contact Dermatitis,FST4,1.0
+7347419344161762585,scin_images\Allergic_Contact_Dermatitis\7347419344161762585.jpg,Allergic Contact Dermatitis,FST4,0.5
+7384973860134767193,scin_images\Allergic_Contact_Dermatitis\7384973860134767193.jpg,Allergic Contact Dermatitis,FST3,0.55
+7481898033541383122,scin_images\Allergic_Contact_Dermatitis\7481898033541383122.jpg,Allergic Contact Dermatitis,FST4,0.55
+7502150881881139289,scin_images\Urticaria\7502150881881139289.jpg,Urticaria,FST2,0.5
+7513738175913196155,scin_images\Pityriasis_rosea\7513738175913196155.jpg,Pityriasis rosea,FST5,0.55
+7518955504313873550,scin_images\Urticaria\7518955504313873550.jpg,Urticaria,FST3,1.0
+7525581487594756530,scin_images\Folliculitis\7525581487594756530.jpg,Folliculitis,FST1,0.67
+7531598251843189572,scin_images\Folliculitis\7531598251843189572.jpg,Folliculitis,FST2,0.62
+7547636948083772648,scin_images\Folliculitis\7547636948083772648.jpg,Folliculitis,FST3,0.5
+7555277930479653112,scin_images\Urticaria\7555277930479653112.jpg,Urticaria,FST3,1.0
+756421321362558186,scin_images\Urticaria\756421321362558186.jpg,Urticaria,FST2,0.55
+7582112913523360713,scin_images\Folliculitis\7582112913523360713.jpg,Folliculitis,FST1,0.57
+7589120847935248859,scin_images\Urticaria\7589120847935248859.jpg,Urticaria,FST4,1.0
+7595933408474634117,scin_images\Urticaria\7595933408474634117.jpg,Urticaria,FST3,1.0
+7607709554728180063,scin_images\Urticaria\7607709554728180063.jpg,Urticaria,FST2,1.0
+773968196160186704,scin_images\Allergic_Contact_Dermatitis\773968196160186704.jpg,Allergic Contact Dermatitis,FST4,0.55
+7750207607646915521,scin_images\Urticaria\7750207607646915521.jpg,Urticaria,FST3,1.0
+7823386482115222997,scin_images\Folliculitis\7823386482115222997.jpg,Folliculitis,FST2,1.0
+782573551119636259,scin_images\Urticaria\782573551119636259.jpg,Urticaria,FST2,1.0
+7830533563007888663,scin_images\Urticaria\7830533563007888663.jpg,Urticaria,FST2,0.55
+7847072988135265602,scin_images\Allergic_Contact_Dermatitis\7847072988135265602.jpg,Allergic Contact Dermatitis,FST3,0.55
+7890977335291622439,scin_images\Allergic_Contact_Dermatitis\7890977335291622439.jpg,Allergic Contact Dermatitis,FST3,0.5
+7891416131138101639,scin_images\Folliculitis\7891416131138101639.jpg,Folliculitis,FST4,0.58
+7920406759212723280,scin_images\Allergic_Contact_Dermatitis\7920406759212723280.jpg,Allergic Contact Dermatitis,FST2,0.5
+792402490224297680,scin_images\Allergic_Contact_Dermatitis\792402490224297680.jpg,Allergic Contact Dermatitis,FST2,0.55
+7980346475722528081,scin_images\Folliculitis\7980346475722528081.jpg,Folliculitis,FST3,0.67
+7999126737267845902,scin_images\Allergic_Contact_Dermatitis\7999126737267845902.jpg,Allergic Contact Dermatitis,FST2,0.55
+8011416491300066998,scin_images\Urticaria\8011416491300066998.jpg,Urticaria,FST4,0.5
+8042347174036829785,scin_images\Allergic_Contact_Dermatitis\8042347174036829785.jpg,Allergic Contact Dermatitis,FST2,0.55
+8044743903952045480,scin_images\Urticaria\8044743903952045480.jpg,Urticaria,FST2,1.0
+8050515733006147917,scin_images\Allergic_Contact_Dermatitis\8050515733006147917.jpg,Allergic Contact Dermatitis,FST3,0.55
+8051408007892164031,scin_images\Folliculitis\8051408007892164031.jpg,Folliculitis,FST3,0.67
+8097381513172060282,scin_images\Urticaria\8097381513172060282.jpg,Urticaria,FST2,0.78
+8118177910878609557,scin_images\Urticaria\8118177910878609557.jpg,Urticaria,FST1,0.67
+8121408208937913379,scin_images\Allergic_Contact_Dermatitis\8121408208937913379.jpg,Allergic Contact Dermatitis,FST2,0.55
+8124107657899971439,scin_images\Allergic_Contact_Dermatitis\8124107657899971439.jpg,Allergic Contact Dermatitis,FST4,0.5
+8128164574096404797,scin_images\Urticaria\8128164574096404797.jpg,Urticaria,FST3,1.0
+8199317997534897211,scin_images\Folliculitis\8199317997534897211.jpg,Folliculitis,FST3,0.5
+8253745265933414534,scin_images\Urticaria\8253745265933414534.jpg,Urticaria,FST2,0.55
+8255790445154914873,scin_images\Pityriasis_rosea\8255790445154914873.jpg,Pityriasis rosea,FST2,0.62
+8262555795614056137,scin_images\Allergic_Contact_Dermatitis\8262555795614056137.jpg,Allergic Contact Dermatitis,FST5,0.67
+8343712868619008858,scin_images\Allergic_Contact_Dermatitis\8343712868619008858.jpg,Allergic Contact Dermatitis,FST6,0.67
+8379699954361855633,scin_images\Psoriasis\8379699954361855633.jpg,Psoriasis,FST3,0.67
+8435198682736521622,scin_images\Urticaria\8435198682736521622.jpg,Urticaria,FST4,1.0
+8456203113692217308,scin_images\Urticaria\8456203113692217308.jpg,Urticaria,FST3,1.0
+8516158991056796103,scin_images\Urticaria\8516158991056796103.jpg,Urticaria,FST3,1.0
+8575692896316024881,scin_images\Allergic_Contact_Dermatitis\8575692896316024881.jpg,Allergic Contact Dermatitis,FST2,0.55
+8598795546166978679,scin_images\Allergic_Contact_Dermatitis\8598795546166978679.jpg,Allergic Contact Dermatitis,FST1,0.67
+860087713358687580,scin_images\Allergic_Contact_Dermatitis\860087713358687580.jpg,Allergic Contact Dermatitis,FST3,0.67
+8657244537639924785,scin_images\Folliculitis\8657244537639924785.jpg,Folliculitis,FST3,1.0
+8661840158842335589,scin_images\Allergic_Contact_Dermatitis\8661840158842335589.jpg,Allergic Contact Dermatitis,FST3,0.5
+8718834558652706682,scin_images\Allergic_Contact_Dermatitis\8718834558652706682.jpg,Allergic Contact Dermatitis,FST2,0.55
+8733225459543319051,scin_images\Allergic_Contact_Dermatitis\8733225459543319051.jpg,Allergic Contact Dermatitis,FST4,0.67
+8857428277161028454,scin_images\Folliculitis\8857428277161028454.jpg,Folliculitis,FST4,0.56
+8876878857268678510,scin_images\Urticaria\8876878857268678510.jpg,Urticaria,FST1,0.67
+8887454391702181267,scin_images\Allergic_Contact_Dermatitis\8887454391702181267.jpg,Allergic Contact Dermatitis,FST2,0.5
+891683595089224671,scin_images\Pityriasis_rosea\891683595089224671.jpg,Pityriasis rosea,FST2,0.55
+8921106678900434918,scin_images\Urticaria\8921106678900434918.jpg,Urticaria,FST2,1.0
+8941724831820638000,scin_images\Urticaria\8941724831820638000.jpg,Urticaria,FST3,0.55
+9019249080445767492,scin_images\Allergic_Contact_Dermatitis\9019249080445767492.jpg,Allergic Contact Dermatitis,FST1,0.67
+903779956878261125,scin_images\Pityriasis_rosea\903779956878261125.jpg,Pityriasis rosea,FST2,0.55
+9076222836036925266,scin_images\Allergic_Contact_Dermatitis\9076222836036925266.jpg,Allergic Contact Dermatitis,FST3,0.55
+9096517364733500072,scin_images\Allergic_Contact_Dermatitis\9096517364733500072.jpg,Allergic Contact Dermatitis,FST5,0.67
+9097048639908724577,scin_images\Urticaria\9097048639908724577.jpg,Urticaria,FST2,0.67
+9100469124329671676,scin_images\Allergic_Contact_Dermatitis\9100469124329671676.jpg,Allergic Contact Dermatitis,FST2,0.55
+9114737540227929305,scin_images\Allergic_Contact_Dermatitis\9114737540227929305.jpg,Allergic Contact Dermatitis,FST2,0.5
+9149077865725302027,scin_images\Allergic_Contact_Dermatitis\9149077865725302027.jpg,Allergic Contact Dermatitis,FST2,0.55
+9222736768901635287,scin_images\Allergic_Contact_Dermatitis\9222736768901635287.jpg,Allergic Contact Dermatitis,FST2,0.5
+935346003160692168,scin_images\Psoriasis\935346003160692168.jpg,Psoriasis,FST3,1.0
+973759811984683137,scin_images\Allergic_Contact_Dermatitis\973759811984683137.jpg,Allergic Contact Dermatitis,FST2,0.67

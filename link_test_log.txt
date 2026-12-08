@@ -1,0 +1,10 @@
+Run date: 2026-12-07
+Rows in these classes with a known skin type: 2537
+Share of rows by host:
+host
+www.dermaamin.com            79.4
+atlasdermatologico.com.br    20.6
+
+atlasdermatologico.com.br: 30 of 522 links tested (random sample, seed 1) -> {'image OK': 30}
+
+www.dermaamin.com: 30 of 2015 links tested (random sample, seed 1) -> {'HTTP 404': 30}
